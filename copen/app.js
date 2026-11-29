@@ -98,6 +98,7 @@ async function loadData() {
   try { supply = await get("supply.json"); } catch { /* 供給データがなくても他の画面は使える */ }
   try {
     catalog = await get("parts-catalog.json");
+    if (!catalog.total) throw new Error("empty"); // パーツリストが準備中（空）のときは、パーツリストの画面を出さない
     catIndex = {};
     catalog.categories.forEach(c => c.diagrams.forEach(d => d.rows.forEach(r => (catIndex[r[1]] ||= []).push({ r, d, c }))));
   } catch { catalog = null; }
@@ -234,7 +235,7 @@ function home() {
   <div class="section"><div class="eyebrow">Menu</div><h2 class="section-title">メンテナンスと車両情報</h2>
   <div class="grid two" style="margin-top:12px">
     <a class="feature plain" href="#alerts"><span class="go">→</span><div class="body"><div class="eyebrow">Maintenance</div><h3>交換タイミングアラート</h3><p>オイル・フルード・冷却水・タイヤの交換日を記録し、1か月半前にお知らせ。</p></div></a>
-    <a class="feature plain" href="#parts"><span class="go">→</span><div class="body"><div class="eyebrow">Parts</div><h3>パーツと品番</h3><p>主要パーツとカテゴリー別パーツリスト${catalog ? `（${catalog.total.toLocaleString()}点）` : ""}${latest ? ` ・ ニュース ${esc(latest.date)}` : ""}</p></div></a>
+    <a class="feature plain" href="#parts"><span class="go">→</span><div class="body"><div class="eyebrow">Parts</div><h3>パーツと品番</h3><p>${catalog ? `主要パーツとカテゴリー別パーツリスト（${catalog.total.toLocaleString()}点）` : "主要パーツのメモ（品番リストは準備中）"}${latest ? ` ・ ニュース ${esc(latest.date)}` : ""}</p></div></a>
     <a class="feature plain" href="#faults"><span class="go">→</span><div class="body"><div class="eyebrow">Inspection</div><h3>点検チェック</h3><p>${esc(data.faultsLead || "")}${data.faults.length}件・${chk}項目。</p></div></a>
     <a class="feature plain" href="#info"><span class="go">→</span><div class="body"><div class="eyebrow">History</div><h3>スペック・歴史</h3><p>メーカー公式資料の諸元と、発売からの年表。</p></div></a>
   </div></div>
@@ -407,9 +408,10 @@ function partsView(path = []) {
     `<button class="chip ${partFilter === k ? "on" : ""}" data-act="filter" data-k="${k}">${k === "all" ? "すべて" : STATUS[k].label} ${counts[k]}</button>`).join("");
   const sources = (supply.sources || []).map(s => `<div class="source">${ext(s.url, s.label)}<br><span class="muted">${esc(s.kind || "")}${s.date ? ` ・ ${esc(s.date)}` : ""}</span></div>`).join("");
   const changes = (supply.changes || []).map(c => `<li><b>${esc(c.date)}</b> ${esc(c.summary)}（${ext(c.url, c.source)}）</li>`).join("");
-  return `${banner(bkey("parts"), "Parts", "パーツと品番", "よく交換する主要パーツの品番。全部品はカテゴリー別パーツリストへ。", "02")}
+  return `${banner(bkey("parts"), "Parts", "パーツと品番", catalog ? "よく交換する主要パーツの品番。全部品はカテゴリー別パーツリストへ。" : "よく交換する主要パーツと自分用の品番メモ。", "02")}
   ${partsTabs("main")}
-  <p class="lead">カテゴリー別の主要パーツです。<b>品番</b>は部品販売サイト partsouq のトヨタ版カタログの表示です（${esc(asOf())}）。カタログに在庫の表示はないため、販売状況は「要確認」から、販売店で確認した結果に自分で変えられます（端末内だけに保存）。</p>
+  ${catalog ? `<p class="lead">カテゴリー別の主要パーツです。<b>品番</b>は部品販売サイト partsouq のトヨタ版カタログの表示です（${esc(asOf())}）。カタログに在庫の表示はないため、販売状況は「要確認」から、販売店で確認した結果に自分で変えられます（端末内だけに保存）。</p>`
+    : `<p class="lead">よく交換する主要パーツです。<b>品番のリストは準備中</b>です。販売店で確認した品番・販売状況・価格を、部品ごとに自分用のメモとして保存できます（端末内だけに保存）。</p>`}
   <p class="small muted" style="margin-top:-6px">※ ${esc(data.partsNote)}</p>
   <div class="toolbar"><input type="text" placeholder="部品名・品番・メモで検索" value="${esc(partQuery)}" data-act="search" aria-label="部品を検索"></div>
   <div class="chips">${chips}</div>
