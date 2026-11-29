@@ -1,0 +1,39 @@
+{
+ "checkedAt": "2026-11-29",
+ "title": "生産終了について",
+ "summary": "ダイハツは2025年9月29日、現行コペンを2026年8月末で生産終了すると発表しました。トヨタのコペン GR SPORT も2026年8月で生産終了と報じられています。生産終了後の部品供給の期間について、このアプリでは公式の発表を確認できていません。部品の在庫はダイハツ／トヨタ販売店でご確認ください。",
+ "sources": [
+  {
+   "label": "Car Watch「ダイハツ、コペン現行モデルを2026年8月末で生産終了」",
+   "url": "https://car.watch.impress.co.jp/docs/news/2050875.html",
+   "kind": "報道",
+   "date": "2025-09-29"
+  },
+  {
+   "label": "くるまのニュース「コペンGRスポーツ 2026年8月に生産終了」",
+   "url": "https://kuruma-news.jp/post/954007",
+   "kind": "報道",
+   "date": "2025-09-30"
+  },
+  {
+   "label": "乗りものニュース「コペン生産終了に感謝の声」",
+   "url": "https://trafficnews.jp/post/591301",
+   "kind": "報道",
+   "date": "2025-10-04"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2025-09-29",
+   "summary": "ダイハツが現行コペンの2026年8月末での生産終了を発表",
+   "source": "Car Watch",
+   "url": "https://car.watch.impress.co.jp/docs/news/2050875.html"
+  },
+  {
+   "date": "2025-09-29",
+   "summary": "トヨタがコペン GR SPORT の2026年8月での生産終了を発表と報道",
+   "source": "くるまのニュース",
+   "url": "https://kuruma-news.jp/post/954007"
+  }
+ ]
+}
