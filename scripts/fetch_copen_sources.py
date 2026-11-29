@@ -9,10 +9,20 @@ FREE = re.compile(r"^(CC0( 1\.0)?|CC BY(-SA)? [0-9.]+( [a-z]+)?|Public domain|PD
 
 
 def get(url, binary=False, headers=None):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        data = r.read()
-        return data if binary else data.decode("utf-8", "replace")
+    # Wikimedia は短時間の連続アクセスで 429 を返すため、間隔を空け、429 のときは待ってやり直す
+    for attempt in range(6):
+        time.sleep(2)
+        req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = r.read()
+                return data if binary else data.decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 5:
+                raise
+            wait = int(e.headers.get("Retry-After") or 0) or 15 * (attempt + 1)
+            print("429, waiting", wait)
+            time.sleep(min(wait, 120))
 
 
 def api(params):
@@ -23,16 +33,14 @@ def api(params):
 def commons():
     os.makedirs(f"{OUT}/commons", exist_ok=True)
     titles = []
-    for q in ["Copen GR SPORT", "Copen GR", "Daihatsu Copen LA400", "Daihatsu Copen Robe", "Daihatsu Copen Cero",
-              "Daihatsu Copen XPLAY", "Toyota Copen", "LA400K Copen", "コペン"]:
+    for q in ["Copen GR SPORT", "Daihatsu Copen LA400"]:
         try:
             res = api({"action": "query", "list": "search", "srsearch": q, "srnamespace": 6, "srlimit": 100})
             titles += [x["title"] for x in res["query"]["search"]]
         except Exception as e:
             print("search failed", q, e)
     for cat in ["Category:Daihatsu Copen GR Sport", "Category:Toyota Copen GR Sport", "Category:Daihatsu Copen (LA400)",
-                "Category:Daihatsu Copen (second generation)", "Category:Daihatsu Copen Robe", "Category:Daihatsu Copen Cero",
-                "Category:Daihatsu Copen XPLAY", "Category:Daihatsu Copen"]:
+                "Category:Daihatsu Copen"]:
         try:
             res = api({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmlimit": 500, "cmtype": "file|subcat"})
             mem = res.get("query", {}).get("categorymembers", [])
@@ -73,7 +81,6 @@ def commons():
             open(f"{OUT}/commons/{name}", "wb").write(get(x["thumb"], binary=True))
             x["saved"] = name
             n += 1
-            time.sleep(0.5)
         except Exception as e:
             print("download failed", x["title"], e)
     json.dump(info, open(f"{OUT}/commons/index.json", "w"), ensure_ascii=False, indent=1)
@@ -97,7 +104,7 @@ def partsouq():
 
 
 if __name__ == "__main__":
-    for f in (commons, partsouq):
+    for f in (commons,):  # partsouq は Cloudflare の確認画面（403）で取得できなかったため外す
         try:
             f()
         except Exception as e:
