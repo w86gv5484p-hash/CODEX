@@ -103,8 +103,28 @@ def partsouq():
         print("partsouq failed", e)
 
 
+def epc():
+    # パーツリストの出典候補（electronicpartscatalogue.com のトヨタ コペン GR SPORT・カタログ 595110）の HTML を保存して構造を確かめる
+    os.makedirs(f"{OUT}/epc", exist_ok=True)
+    hdr = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+           "Accept": "text/html", "Accept-Language": "en-US,en;q=0.9"}
+    for name, url in [("root-pt", "https://electronicpartscatalogue.com/pt/toyota/catalog/JP/595110"),
+                      ("root-en", "https://electronicpartscatalogue.com/en/toyota/catalog/JP/595110"),
+                      ("robots", "https://electronicpartscatalogue.com/robots.txt")]:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=60) as r:
+                open(f"{OUT}/epc/{name}.html", "wb").write(r.read())
+                print(name, r.status)
+        except urllib.error.HTTPError as e:
+            open(f"{OUT}/epc/{name}.html", "wb").write(e.read())
+            print(name, "HTTP", e.code)
+        except Exception as e:
+            print(name, "failed", e)
+        time.sleep(3)
+
+
 if __name__ == "__main__":
-    for f in (commons,):  # partsouq は Cloudflare の確認画面（403）で取得できなかったため外す
+    for f in (epc,):  # 写真は取得済み。partsouq は Cloudflare の確認画面（403）で取得できなかったため外す
         try:
             f()
         except Exception as e:
