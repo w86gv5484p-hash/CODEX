@@ -1,1 +1,202 @@
-{}
+{
+ "hero": {
+  "file": "hero.webp",
+  "title": "Toyota COPEN GR SPORT (3BA-LA400A-KMVZ) front.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_COPEN_GR_SPORT_(3BA-LA400A-KMVZ)_front.jpg",
+  "caption": "GR SPORT 5MT（トヨタ版・幌を開けた状態）"
+ },
+ "blue-front": {
+  "file": "blue-front.webp",
+  "title": "Toyota COPEN GR SPORT CVT (3BA-LA400A-KBVZ) front.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_COPEN_GR_SPORT_CVT_(3BA-LA400A-KBVZ)_front.jpg",
+  "caption": "GR SPORT CVT（トヨタ版）のフロント",
+  "slot": "gallery"
+ },
+ "yellow-rear": {
+  "file": "yellow-rear.webp",
+  "title": "Toyota COPEN GR SPORT (3BA-LA400A-KMVZ) rear.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_COPEN_GR_SPORT_(3BA-LA400A-KMVZ)_rear.jpg",
+  "caption": "ディフューザー形状の専用リヤバンパー",
+  "slot": "gallery"
+ },
+ "white-daihatsu": {
+  "file": "white-daihatsu.webp",
+  "title": "Daihatsu COPEN GR SPORT (3BA-LA400K-KBVZ).jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Daihatsu_COPEN_GR_SPORT_(3BA-LA400K-KBVZ).jpg",
+  "caption": "ダイハツ版 GR SPORT（CVT）",
+  "slot": "gallery"
+ },
+ "red-front": {
+  "file": "red-front.webp",
+  "title": "Toyota COPEN GR SPORT (3BA-LA400A) front.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_COPEN_GR_SPORT_(3BA-LA400A)_front.jpg",
+  "caption": "ルーフを閉じた GR SPORT（トヨタ版）",
+  "slot": "gallery"
+ },
+ "blue-open-rear": {
+  "file": "blue-open-rear.webp",
+  "title": "Toyota COPEN GR SPORT (3BA-LA400A-KBVZ) rear.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_COPEN_GR_SPORT_(3BA-LA400A-KBVZ)_rear.jpg",
+  "caption": "オープン時のリヤビュー",
+  "slot": "gallery"
+ },
+ "black-front": {
+  "file": "black-front.webp",
+  "title": "2019–2021 Daihatsu Copen GR Sport in Black Mica Metallic, front left.jpg",
+  "author": "Mr.choppers",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2019%E2%80%932021_Daihatsu_Copen_GR_Sport_in_Black_Mica_Metallic,_front_left.jpg",
+  "caption": "ブラックマイカメタリックの GR SPORT",
+  "slot": "gallery"
+ },
+ "white-front": {
+  "file": "white-front.webp",
+  "title": "Daihatsu Copen (LA400K) GR SPORT, CVT, 2021, front.jpg",
+  "author": "Kazyakuruma",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Daihatsu_Copen_(LA400K)_GR_SPORT,_CVT,_2021,_front.jpg",
+  "caption": "ダイハツ版 GR SPORT（2021年式・CVT）",
+  "slot": "gallery"
+ },
+ "red-rear": {
+  "file": "red-rear.webp",
+  "title": "Toyota COPEN GR SPORT (3BA-LA400A) rear.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_COPEN_GR_SPORT_(3BA-LA400A)_rear.jpg",
+  "caption": "ルーフを閉じたリヤビュー",
+  "slot": "gallery"
+ },
+ "blue-showroom": {
+  "file": "blue-showroom.webp",
+  "title": "Toyota COPEN GR SPORT (3BA-LA400A-KBVZ) front.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_COPEN_GR_SPORT_(3BA-LA400A-KBVZ)_front.jpg",
+  "caption": "展示車の GR SPORT（トヨタ版・CVT）",
+  "slot": "gallery"
+ },
+ "black-rear": {
+  "file": "black-rear.webp",
+  "title": "2019–2021 Daihatsu Copen GR Sport in Black Mica Metallic, rear left.jpg",
+  "author": "Mr.choppers",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2019%E2%80%932021_Daihatsu_Copen_GR_Sport_in_Black_Mica_Metallic,_rear_left.jpg",
+  "caption": "ブラックの GR SPORT（リヤ）",
+  "slot": "gallery"
+ },
+ "wheel": {
+  "file": "wheel.webp",
+  "title": "The tire wheel of Toyota COPEN GR SPORT (3BA-LA400A-KMVZ).jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_tire_wheel_of_Toyota_COPEN_GR_SPORT_(3BA-LA400A-KMVZ).jpg",
+  "caption": "BBS製 16インチ鍛造アルミホイール",
+  "slot": "detail"
+ },
+ "interior-mt": {
+  "file": "interior-mt.webp",
+  "title": "Toyota COPEN GR SPORT (3BA-LA400A-KMVZ) interior.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_COPEN_GR_SPORT_(3BA-LA400A-KMVZ)_interior.jpg",
+  "caption": "5MT車のコクピット",
+  "slot": "detail"
+ },
+ "interior-momo": {
+  "file": "interior-momo.webp",
+  "title": "Daihatsu Copen (LA400K) GR SPORT, CVT, 2021, interior.jpg",
+  "author": "Kazyakuruma",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Daihatsu_Copen_(LA400K)_GR_SPORT,_CVT,_2021,_interior.jpg",
+  "caption": "MOMO製ステアリングと CVT のコクピット",
+  "slot": "detail"
+ },
+ "trunk": {
+  "file": "trunk.webp",
+  "title": "The trunkroom of Toyota COPEN GR SPORT (3BA-LA400A-KBVZ).jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_trunkroom_of_Toyota_COPEN_GR_SPORT_(3BA-LA400A-KBVZ).jpg",
+  "caption": "トランクルーム（ルーフ収納部）",
+  "slot": "detail"
+ },
+ "white-rear": {
+  "file": "white-rear.webp",
+  "title": "Daihatsu Copen (LA400K) GR SPORT, CVT, 2021, rear.jpg",
+  "author": "Kazyakuruma",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Daihatsu_Copen_(LA400K)_GR_SPORT,_CVT,_2021,_rear.jpg",
+  "caption": "ダイハツ版 GR SPORT のリヤ",
+  "slot": "detail"
+ },
+ "rally": {
+  "file": "rally.webp",
+  "title": "Osaka Auto Messe 2023 (110) - Daihatsu COPEN GR SPORT (3BA-LA400K-KMVZ) in 2022 Japan Rally Championship.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2023_(110)_-_Daihatsu_COPEN_GR_SPORT_(3BA-LA400K-KMVZ)_in_2022_Japan_Rally_Championship.jpg",
+  "caption": "全日本ラリー選手権（2022年）参戦車の展示",
+  "slot": "detail"
+ },
+ "interior-cvt": {
+  "file": "interior-cvt.webp",
+  "title": "Toyota COPEN GR SPORT (3BA-LA400A-KBVZ) interior.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_COPEN_GR_SPORT_(3BA-LA400A-KBVZ)_interior.jpg",
+  "caption": "CVT車のコクピット"
+ },
+ "wheel-cvt": {
+  "file": "wheel-cvt.webp",
+  "title": "The tire wheel of Toyota COPEN GR SPORT CVT (3BA-LA400A-KBVZ).jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_tire_wheel_of_Toyota_COPEN_GR_SPORT_CVT_(3BA-LA400A-KBVZ).jpg",
+  "caption": "GR SPORT CVT のホイール"
+ },
+ "concept": {
+  "file": "concept.webp",
+  "title": "Osaka Auto Messe 2019 (163) - Daihatsu COPEN GR SPORT CONEPT.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2019_(163)_-_Daihatsu_COPEN_GR_SPORT_CONEPT.jpg",
+  "caption": "COPEN GR SPORT CONCEPT（大阪オートメッセ2019）"
+ },
+ "concept-grille": {
+  "file": "concept-grille.webp",
+  "title": "Osaka Auto Messe 2019 (164) - Daihatsu COPEN GR SPORT CONEPT.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2019_(164)_-_Daihatsu_COPEN_GR_SPORT_CONEPT.jpg",
+  "caption": "コンセプトカーの Functional MATRIX グリル"
+ },
+ "concept-rear": {
+  "file": "concept-rear.webp",
+  "title": "Osaka Auto Messe 2019 (165) - Daihatsu COPEN GR SPORT CONEPT.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2019_(165)_-_Daihatsu_COPEN_GR_SPORT_CONEPT.jpg",
+  "caption": "コンセプトカーのリヤ"
+ },
+ "rally-2025": {
+  "file": "rally-2025.webp",
+  "title": "Osaka Auto Messe 2025 (137) - Daihatsu COPEN GR SPORT Rally Car.jpg",
+  "author": "Tokumeigakarinoaoshima",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2025_(137)_-_Daihatsu_COPEN_GR_SPORT_Rally_Car.jpg",
+  "caption": "GR SPORT ラリーカー（大阪オートメッセ2025）"
+ }
+}

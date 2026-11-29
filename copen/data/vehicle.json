@@ -14,7 +14,17 @@
   ],
   "galleryTitle": "COPEN GR SPORT"
  },
- "banners": {},
+ "banners": {
+  "alerts": "blue-open-rear",
+  "parts": "wheel-cvt",
+  "catalog": "trunk",
+  "faults": "white-rear",
+  "specs": "interior-cvt",
+  "history": "concept",
+  "dev": "concept-grille",
+  "credits": "rally-2025",
+  "terms": "black-rear"
+ },
  "infoHeads": {
   "specs": "トヨタ公式「コペン GR SPORT 主要諸元表」（2025年7月版）の数値。",
   "history": "2013年のコンセプトから、2026年8月の生産終了（発表）まで。",

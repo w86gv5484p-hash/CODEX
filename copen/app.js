@@ -465,7 +465,7 @@ function info() {
   } else if (infoTab === "credits") {
     body = `<div class="mosaic">${Object.keys(photos).map(k => `<figure class="tile" data-photo="${k}">${pic(k)}<figcaption>${esc(photos[k].caption)}</figcaption></figure>`).join("")}</div>
       <ul class="credits" style="margin-top:16px;padding-left:18px">${Object.values(photos).map(p => `<li>${esc(p.caption)} — ${esc(p.author)}、${ext(p.source, p.title)}（${esc(p.license)}）</li>`).join("")}</ul>
-      <p class="small muted">いずれも Wikimedia Commons で公開されている CC0 / CC BY 2.0 / CC BY-SA 4.0 の画像を、幅1280px以下に縮小・WebP変換して使用しています（変更点はこの縮小・形式変換のみ）。ライセンス本文は各リンク先をご覧ください。メーカーの公式画像ではなく、写っている車両・ナンバー・人物とこのアプリは関係ありません。</p>`;
+      <p class="small muted">いずれも Wikimedia Commons で公開されている CC0 / CC BY-SA 4.0 の画像を、幅1280px以下に縮小・WebP変換して使用しています（変更点はこの縮小・形式変換のみ）。ライセンス本文は各リンク先をご覧ください。メーカーの公式画像ではなく、写っている車両・ナンバー・人物とこのアプリは関係ありません。</p>`;
   } else {
     body = `<div class="card">${termsHtml()}</div>
       <p class="small muted">写真は Wikimedia Commons の自由ライセンス画像です（「写真クレジット」参照）。メーカーの画像・ロゴは使用していません。</p>`;
