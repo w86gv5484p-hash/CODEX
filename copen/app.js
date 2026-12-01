@@ -288,11 +288,12 @@ function fmtNo(s) {
   if (/^[0-9A-Z]{12}$/.test(s)) return `${s.slice(0, 5)}-${s.slice(5, 10)}-${s.slice(10)}`;
   return s;
 }
-// ボルト・ナット・ワッシャー・クリップなどの汎用部品（90〜96で始まる品番）。初期状態では隠す。
-const isHw = r => /^9[0-6]/.test(r[1]);
+// ボルト・ナット・ワッシャー・クリップなどの締結部品（部品名で判定）。初期状態では隠す。
+// コペンは 90048- などの品番にスパークプラグやベルトも含まれるため、品番では判定しない。
+const isHw = r => /^(BOLT|NUT|WASHER|SCREW|CLIP|PIN|RIVET|GROMMET|CLAMP|BAND|RETAINER|NUT\b|PLUG, HOLE|HOLE PLUG)\b/.test(r[2]);
 // 図・品番ごとのリンク。図のURLがなければカタログの入口を開く。品番は partsouq の検索で開く。
 const diagramUrl = d => safeUrl(d.url) || catalog.source.url;
-const partUrl = no => (catalog?.source?.searchUrl || "").replace("{no}", encodeURIComponent(no));
+const partUrl = no => (catalog?.source?.searchUrl || "").replace("{no}", encodeURIComponent(fmtNo(no)));
 function asOf() {
   if (!catalog?.checkedAt) return "";
   const days = diffDays(parse(catalog.checkedAt), today());
@@ -310,7 +311,7 @@ const catRows = list => list.filter(r => showHw || !isHw(r));
 function catItem(r, d, main, showDiagram = false) {
   return `<div class="part" data-act="cpart" data-no="${esc(r[1])}" role="button" tabindex="0">
     <div><div class="name">${esc(r[2])}</div>
-    <div class="sub"><b class="pn">${esc(fmtNo(r[1]))}</b>${r[3] ? ` ・ 数量 ${esc(r[3])}` : ""}${showDiagram ? ` ・ ${esc(d.title)}` : r[0] ? ` ・ 図の番号 ${esc(r[0])}` : ""}${main.has(r[1]) ? ` ・ <span style="color:var(--gold)">★主要パーツ</span>` : ""}</div>
+    <div class="sub"><b class="pn">${esc(fmtNo(r[1]))}</b>${r[3] ? ` ・ 数量 ${esc(r[3])}` : ""}${showDiagram ? ` ・ ${esc(d.title)}` : r[0] ? ` ・ 図中の番号 ${esc(r[0])}` : ""}${main.has(r[1]) ? ` ・ <span style="color:var(--gold)">★主要パーツ</span>` : ""}</div>
     ${r[4] ? `<div class="sub muted">${esc(r[4])}</div>` : ""}</div>
     <span class="go-sm" aria-hidden="true">›</span></div>`;
 }
@@ -340,7 +341,7 @@ function catalogView(path) {
     const groups = cat.diagrams.map(d => ({ d, rows: catRows(d.rows) })).filter(x => x.rows.length);
     body = `${tools}<nav class="crumbs"><a href="#parts/all">すべてのカテゴリー</a><span class="sep">›</span><span>${esc(cat.name)}</span></nav>
       <p class="small muted">${groups.reduce((n, g) => n + g.rows.length, 0).toLocaleString()}点 ・ ${groups.length}図</p>
-      ${groups.map(({ d, rows }) => `<details class="type-group" ${groups.length <= 2 || rows.some(r => main.has(r[1])) ? "open" : ""}><summary><span>${d.code ? `<span class="code">${esc(d.code)}</span>` : ""}${esc(d.title)}</span><span class="muted small">${rows.length}点</span></summary>
+      ${groups.map(({ d, rows }) => `<details class="type-group" ${groups.length <= 2 || rows.some(r => main.has(r[1])) ? "open" : ""}><summary><span>${d.code ? `<span class="code">${esc(d.code)}</span>` : ""}${esc(d.title)}${d.en ? `<span class="muted small" style="display:block;font-weight:400">${esc(d.en)}</span>` : ""}</span><span class="muted small">${rows.length}点</span></summary>
           <div class="list"><div class="part" style="cursor:default"><div class="sub">品番は${esc(asOf())}の表示です。</div>${liveLink(d)}</div>${rows.map(r => catItem(r, d, main)).join("")}</div></details>`).join("") || `<p class="muted">該当する部品はありません。</p>`}
       ${catalogNote()}
       <div class="toolbar"><a class="btn small" href="#parts/all">‹ カテゴリー一覧へ</a></div>`;

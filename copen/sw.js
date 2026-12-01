@@ -1,5 +1,5 @@
 // オフラインでも直近の内容を表示する Service Worker（通信優先、失敗時に保存済みを返す）。
-const CACHE = "copen-care-v2";
+const CACHE = "copen-care-v3";
 const CORE = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.webmanifest", "./icon.svg",
   "./data/vehicle.json", "./data/supply.json", "./img/hero.svg",
   "./data/photos.json", "./data/parts-catalog.json", "./img/hero.webp"];
