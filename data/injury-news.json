@@ -1,141 +1,239 @@
 {
-  "checkedAt": "2026-12-03T06:00:13+00:00",
+  "checkedAt": "2026-12-03T12:02:55+00:00",
   "windowDays": 14,
   "items": [
     {
       "playerId": "ritsu-doan",
       "playerName": "堂安 律",
-      "publishedAt": "2026-12-03T03:00:22+00:00",
-      "date": "2026-12-03",
-      "title": "フランクフルトMF堂安律が負傷欠場…シュトゥットガルト戦で足首をひねる",
-      "publisher": "ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IaVh3YXRrRFA5ZHp2WHhjYlRBTTB2d2tsMFJxMTNoTGhzeFphTFlPMDJaUWEyMzJpYm1zVC03TzFHeVZqdk1MbEpzTHFjS2xVRVBDSzNpQ0xZZHpkcWtWODJEeXM1ZGJ4Q0hQZjJINFBoRkZpcVl2U2MtVQ?oc=5"
+      "title": "フランクフルトMF堂安律が負傷欠場…シュトゥットガルト戦で足首をひねる (サッカーキング)",
+      "publisher": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnpaX3E2VlNOSVhqTExXM0tuTU5NeWZxRlE5T3JBNGlELVZrNWFra05FRm1aZUFGcFY1OVZUaWlWZmhjYmpWdkZTV2NiWmk2elpva2ZJbDkxUlM5aWFteEZ3ODJ5SXdZaG82ZXlWcHVTLTQxNzJWRVFuZGFXbEtPUU5iNm5fenBicWN5RTF3?oc=5",
+      "publishedAt": "2026-12-03T02:46:38+00:00",
+      "date": "2026-12-03"
     },
     {
       "playerId": "ritsu-doan",
       "playerName": "堂安 律",
-      "publishedAt": "2026-12-03T01:51:50+00:00",
-      "date": "2026-12-03",
       "title": "堂安律が負傷でドルトムント戦欠場…直前のリーグ戦で足を痛めるの写真",
       "publisher": "ゲキサカ",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jWU5TNlRJSWUtaW5XRFkzWFg2VC1SQm1yaEFfU0hZVGY2UE9MWGJiOExmUS1HRjZMWHlXNm96MUg3ZFlxd2drWjF3eGxHdWdYMFNqalJ2YWVhcTI2dkE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jWU5TNlRJSWUtaW5XRFkzWFg2VC1SQm1yaEFfU0hZVGY2UE9MWGJiOExmUS1HRjZMWHlXNm96MUg3ZFlxd2drWjF3eGxHdWdYMFNqalJ2YWVhcTI2dkE?oc=5",
+      "publishedAt": "2026-12-03T01:51:50+00:00",
+      "date": "2026-12-03"
     },
     {
       "playerId": "takefusa-kubo",
       "playerName": "久保 建英",
-      "publishedAt": "2026-12-02T14:00:32+00:00",
-      "date": "2026-12-02",
       "title": "ソシエダMF久保建英3試合ぶり先発復帰も現地評価は真っ二つ スペイン紙は「後半は存在感を失った」と指摘、一方で改善を評価する声も",
       "publisher": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORER0T0JReXRuWU5EbmxpbVVpNXBGRlBZaGVOeUNqNFhjS1htdlpLVFo4bGNKX1B1eElrd2YxaWNES3ZvU2daT3NFODZZVUtsMjFnQ0ppMlJXQjdZNHdRRDJaWUJDcDZFMzc3dTRCZmh0M2Z1bXoxTkc2TFlaSkxpb1laN0JYaGdZSlFxbkxYQWRBM1J1MC0yMtIBlAFBVV95cUxPeHEzY3hnZDBXeDFFLWE3OFFzUXZZbkVNZkVJQ0wyeTFOV2NSUFQ4Ynp0SC1ubktyTUFIZlZLNTN1eHdMV2VMam12dkdtUl8waTZ0UVBRNkZBREFuelpRYzI0ZmF2WGMzSEl6NzhfRVFuN2xYR0JLTGZKem1QRjFFbG9xTkRmRkhhQVFicDlkOUpFbjRL?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORER0T0JReXRuWU5EbmxpbVVpNXBGRlBZaGVOeUNqNFhjS1htdlpLVFo4bGNKX1B1eElrd2YxaWNES3ZvU2daT3NFODZZVUtsMjFnQ0ppMlJXQjdZNHdRRDJaWUJDcDZFMzc3dTRCZmh0M2Z1bXoxTkc2TFlaSkxpb1laN0JYaGdZSlFxbkxYQWRBM1J1MC0yMtIBlAFBVV95cUxPeHEzY3hnZDBXeDFFLWE3OFFzUXZZbkVNZkVJQ0wyeTFOV2NSUFQ4Ynp0SC1ubktyTUFIZlZLNTN1eHdMV2VMam12dkdtUl8waTZ0UVBRNkZBREFuelpRYzI0ZmF2WGMzSEl6NzhfRVFuN2xYR0JLTGZKem1QRjFFbG9xTkRmRkhhQVFicDlkOUpFbjRL?oc=5",
+      "publishedAt": "2026-12-02T14:00:32+00:00",
+      "date": "2026-12-02"
     },
     {
       "playerId": "kaishu-sano",
       "playerName": "佐野 海舟",
-      "publishedAt": "2026-12-01T22:19:21+00:00",
-      "date": "2026-12-02",
       "title": "【今日のキッカー】佐野海舟、練習欠席は負傷ではなく負荷管理 。他",
       "publisher": "タグマ！",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sTGVUMkZqSVJGNl9leXpBbTFZYVlxY0FmbS1sbGpyTld4YUxzeS1vUFpERjh6SUhkVFU0azl2cnYzZjVkUjlxZEc0bUs2OXFqdGRnTHl5c1IxcUFKdUhidg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sTGVUMkZqSVJGNl9leXpBbTFZYVlxY0FmbS1sbGpyTld4YUxzeS1vUFpERjh6SUhkVFU0azl2cnYzZjVkUjlxZEc0bUs2OXFqdGRnTHl5c1IxcUFKdUhidg?oc=5",
+      "publishedAt": "2026-12-01T22:19:21+00:00",
+      "date": "2026-12-02"
     },
     {
       "playerId": "takehiro-tomiyasu",
       "playerName": "冨安 健洋",
-      "publishedAt": "2026-12-01T12:03:30+00:00",
-      "date": "2026-12-01",
-      "title": "冨安健洋、「実戦復帰が近づいている」「回復は順調に進んでいる」",
-      "publisher": "千葉テレビ放送",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jWmIzYnFGdkEyZ1o1SnV5OGR4bmZHbEJUbjlDZkIwaHAtdEgwRVRRRFFnSFBoMlR1NHBWSkdyWUU2S2dZNF85bXhQZEplbk5maVZtLURxaXZ1Wkd6ZnBZ?oc=5"
-    },
-    {
-      "playerId": "takehiro-tomiyasu",
-      "playerName": "冨安 健洋",
-      "publishedAt": "2026-12-01T07:18:23+00:00",
-      "date": "2026-12-01",
       "title": "クリスタルパレス冨安健洋が復帰に近づく 指揮官が「順調な回復でポジティブ」と明かす（スポニチアネックス）",
       "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wdE05T3hzRWpxR0RGNFllVVhCaWFIZkRLUk1xLTVrNll2ZmlhS1VJTU5xcE1paTd6NjZPOFZ1djViemx6WkUtaDBtS0N3NHpldThCS2EwREE1UFUtTEZuWnVLOS04NHl2TFBQZ1BGMHh0N3I2MTJHQWRqcUNLZXc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wdE05T3hzRWpxR0RGNFllVVhCaWFIZkRLUk1xLTVrNll2ZmlhS1VJTU5xcE1paTd6NjZPOFZ1djViemx6WkUtaDBtS0N3NHpldThCS2EwREE1UFUtTEZuWnVLOS04NHl2TFBQZ1BGMHh0N3I2MTJHQWRqcUNLZXc?oc=5",
+      "publishedAt": "2026-12-01T07:18:23+00:00",
+      "date": "2026-12-01"
     },
     {
       "playerId": "takehiro-tomiyasu",
       "playerName": "冨安 健洋",
-      "publishedAt": "2026-12-01T03:15:13+00:00",
-      "date": "2026-12-01",
       "title": "冨安健洋、ついに古傷の負傷から復帰へ！「明日の合流は時期尚早だが…」とパレス新監督が注目発言",
       "publisher": "Qoly",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9nbjMzelJ0MUdkMVdTZi1BX1RXS2thcjlxdXR6bENpVVdMVjJVNlZDdlBfR3F2ekttYWJTREZ6bDI?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9nbjMzelJ0MUdkMVdTZi1BX1RXS2thcjlxdXR6bENpVVdMVjJVNlZDdlBfR3F2ekttYWJTREZ6bDI?oc=5",
+      "publishedAt": "2026-12-01T03:15:13+00:00",
+      "date": "2026-12-01"
+    },
+    {
+      "playerId": "takehiro-tomiyasu",
+      "playerName": "冨安 健洋",
+      "title": "クリスタルパレス冨安健洋「チーム練習に合流」復帰間近と監督 ９月下旬にふくらはぎを痛め離脱 - プレミアリーグ写真ニュース",
+      "publisher": "日刊スポーツ",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU29jVDRTYlJfN0RGYWlRalI1c3dOX2E2cUJwcnItTjVRRjB4V1NvbkZYMGUtNlhleTF5V2loZExiY0JYU29kLTNwdG9iOEpNS0pQc3lpSDh3Q3ZCYjlmM2Itd3BLcjdmSTRfZk1XMWE4dHlwVTlHbVhBajJFcWhNU0F4dGFpeG1XRTRrc1RVbzQ2M2hQ?oc=5",
+      "publishedAt": "2026-12-01T03:05:51+00:00",
+      "date": "2026-12-01"
     },
     {
       "playerId": "takumi-minamino",
       "playerName": "南野 拓実",
-      "publishedAt": "2026-12-01T02:38:39+00:00",
-      "date": "2026-12-01",
       "title": "なぜ南野拓実の離脱は森保ジャパンに痛手なのか？ #エキスパートトピ(森田泰史)へのコメント",
       "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXdGR0RYWUhodGxBXzc0SUs5UUdrdThxOWZvWE0tUE9SX184SXI3a3hxMl9iOUZMamlpXzFPb1NrdklJY1BfTVdWdl9tNmswRGNZZHF4MWQ0emJYOEFrOGt1QnVESFprNENDaG5COWxETmlKanJnM2IzVFdfVmJTcU9NdzVSY2I5Njlta0x3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXdGR0RYWUhodGxBXzc0SUs5UUdrdThxOWZvWE0tUE9SX184SXI3a3hxMl9iOUZMamlpXzFPb1NrdklJY1BfTVdWdl9tNmswRGNZZHF4MWQ0emJYOEFrOGt1QnVESFprNENDaG5COWxETmlKanJnM2IzVFdfVmJTcU9NdzVSY2I5Njlta0x3?oc=5",
+      "publishedAt": "2026-12-01T02:38:39+00:00",
+      "date": "2026-12-01"
+    },
+    {
+      "playerId": "ayase-ueda",
+      "playerName": "上田 綺世",
+      "title": "「叫んじゃいました！」上田綺世、復帰後初ゴールにファン驚がく 「復帰から早すぎ！」「これからもワクワクさせてよ」と祝福の声",
+      "publisher": "47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlOC1NbkktNUM1ODFLYzYzX1FFY19aRWFZRGpFSmRsRW1xdHBCaTUtMzZOUWJaWDJIUy1hajMwZ0pfU3FLTXhJUUk2VQ?oc=5",
+      "publishedAt": "2026-11-30T22:00:00+00:00",
+      "date": "2026-12-01"
     },
     {
       "playerId": "takefusa-kubo",
       "playerName": "久保 建英",
-      "publishedAt": "2026-11-30T08:11:49+00:00",
-      "date": "2026-11-30",
       "title": "【ラ・リーガ】「非常に心配だ」久保建英の先発復帰に現地紙辛辣…交代出場の19歳がゴール (スポーティングニュース日本版)",
       "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQmJCZXlVSVZoOW9jSW9Ha01EOUNsNlRrbHNPVUowUUtUNklNMjY4OWZNdm9QUkY0UEQzQWh3TlpTbjhoMlVUanU2VW9Qc080RmMyWkIwMWc0ZllxcUJnbnVTWms1QUl6WjZYVHZCcUJxMEFKV1JxNi1QTkI0RHhqckxDcERqeGNzR042cFZ3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQmJCZXlVSVZoOW9jSW9Ha01EOUNsNlRrbHNPVUowUUtUNklNMjY4OWZNdm9QUkY0UEQzQWh3TlpTbjhoMlVUanU2VW9Qc080RmMyWkIwMWc0ZllxcUJnbnVTWms1QUl6WjZYVHZCcUJxMEFKV1JxNi1QTkI0RHhqckxDcERqeGNzR042cFZ3?oc=5",
+      "publishedAt": "2026-11-30T08:11:49+00:00",
+      "date": "2026-11-30"
     },
     {
       "playerId": "takefusa-kubo",
       "playerName": "久保 建英",
-      "publishedAt": "2026-11-30T08:01:18+00:00",
-      "date": "2026-11-30",
       "title": "【動画】「非常に心配だ」久保建英の先発復帰に現地紙辛辣…交代出場の19歳がゴール",
       "publisher": "Sporting News JP",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakZBNGxlVS1vYlhCVU5LdV90dXRNYS1MYUZhSVlJTEFOTkJaYlJZd3lwdFdrUWdtVU40ZkJYb1lwSzExRFUteGFOWjB6aXQ0bkJzU1RPcExCeWtWVDAwdEFiMU1ya2FhbVN1TzQ5ZVB6VnZxQzBxUnpkcjJTRkQ1WVdhM01qS1FfQTM2LWFTRDFIMFRGSnNMV2tuY1pZUEdPUnBZYjBBQno?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakZBNGxlVS1vYlhCVU5LdV90dXRNYS1MYUZhSVlJTEFOTkJaYlJZd3lwdFdrUWdtVU40ZkJYb1lwSzExRFUteGFOWjB6aXQ0bkJzU1RPcExCeWtWVDAwdEFiMU1ya2FhbVN1TzQ5ZVB6VnZxQzBxUnpkcjJTRkQ1WVdhM01qS1FfQTM2LWFTRDFIMFRGSnNMV2tuY1pZUEdPUnBZYjBBQno?oc=5",
+      "publishedAt": "2026-11-30T08:01:18+00:00",
+      "date": "2026-11-30"
+    },
+    {
+      "playerId": "ayase-ueda",
+      "playerName": "上田 綺世",
+      "title": "上田綺世、バイエルン戦で復帰後初ゴール リールは逆転でCL今季初勝利",
+      "publisher": "テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41b0JPU2pKQ2J4SHFDZXcxMFc5NEQwRjhRTUJreHEwYmdoRThhTEtjYnNfbnA1aGVGc2YxdGxmcEFCbXhBX09JSEk4VWtmOG04OENKQi1iUy0tdURKREZ2VUJTU2wtZHZrLWRfUXhTOVE?oc=5",
+      "publishedAt": "2026-11-27T08:30:00+00:00",
+      "date": "2026-11-27"
+    },
+    {
+      "playerId": "ayase-ueda",
+      "playerName": "上田 綺世",
+      "title": "上田綺世、ケガからの復帰後初ゴール!リールはバイエルンミュンヘンに逆転勝利 ヨーロッパ・チャンピオンズリーグ",
+      "publisher": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSXphQjdIaDc2UTZvVXdBTHJwZHM2NGJFN1NWZS05S2d0OTVmRGZJaXVKbER4TUtxX2NES0wzdHJwYWg0U1NwLWRoaTVwT3J6bFY1d0hrb2Y5emdsSE11RVc3Z0ZZYTU0UUY2OVRuby0zZldqblMtT08xcTZPSGJiWWlaOUQtS2F1Rkg2RmJ3?oc=5",
+      "publishedAt": "2026-11-26T03:26:00+00:00",
+      "date": "2026-11-26"
+    },
+    {
+      "playerId": "kento-shiogai",
+      "playerName": "塩貝 健人",
+      "title": "ヴォルフスブルクFW塩貝健人が戦線離脱へ 左太もも裏に重傷を負ったか (2026年11月24日掲載)",
+      "publisher": "ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zTTd5TmJSRUcwWW5hRUZUdWRhTkpBWS1pb2pJWjNFTHpmQ0hIOVhNQ0FqZVJGSXlwVXREbVp5dkxfMlR2VFRPOUk2MGtHN0xFSFdhWGlEQzdNeHFubFE?oc=5",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "date": "2026-11-24"
+    },
+    {
+      "playerId": "kento-shiogai",
+      "playerName": "塩貝 健人",
+      "title": "「痛恨のニュースだ」塩貝健人が左太もも裏の筋肉を負傷 重傷で当面離脱へ「重度の筋肉の損傷」…クラブが公式発表",
+      "publisher": "スポーツブル",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8xX2cwMERTeUFaU21LQU9yM1RPSUV0bW1XMDRJZWw0NkN5aVlmejlhRVh4M2Y1X00zd1o1V0ExUm1OZjdmVUdV?oc=5",
+      "publishedAt": "2026-11-24T06:08:40+00:00",
+      "date": "2026-11-24"
+    },
+    {
+      "playerId": "kento-shiogai",
+      "playerName": "塩貝 健人",
+      "title": "ウォルフスブルクFW塩貝健人が重度の筋損傷 クラブが発表、全治不明「当面は出場できない」",
+      "publisher": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcTFGcld4bllhck02OFVVMmVKOFQyZElMOVZrTEZCV1NkTWkyWExhX2I0eURXMmxJWWlkNVN3eFlmaW9fUGZBR3F1UnBlUThfWWFmQW9CYlJQd2QyYWJXMFVwVTBDQThPNnBUTkpJYjc4aEhUZUNUM1FpX0Rkb0dQcHBVVy1rRHZBWUw3a29ma0Naa1R1SmfSAZsBQVVfeXFMT1ctLXJvb0FJaktJdFRwa2tnQTB6U1dOYm9GTlFMd3UzWkQxUmFTRDluNjljdHNzNVNlc1FGQ2Npc1RnSWY0R01nTnN2QTRsQ1ZOLUtaZGVFUkJsOUZsYVFxQjdMdFV0Q0JyTFM4MUpONDk2bzJaZHJhVmNqV0pCWHRmZ1BCMnBBd05qRm9uOHRvbUZ5SWtnbmxLNjQ?oc=5",
+      "publishedAt": "2026-11-24T02:29:00+00:00",
+      "date": "2026-11-24"
     },
     {
       "playerId": "koki-machida",
       "playerName": "町田 浩樹",
-      "publishedAt": "2026-11-25T09:16:00+00:00",
-      "date": "2026-11-25",
       "title": "「ごめん…」「機内は地獄のようでした」フライト中の妻に届いた絶望のLINE…サッカー日本代表DF町田浩樹からW杯を奪った大ケガの真相（Number Web）",
       "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zYjlYSER1amdyeGVmTENGelJyRmN3ZFJjeHBBWU1mOFRvamFfeDV4ckF4VEZxV0FCSjRWX3NmSUUyMzc1X1FkNEk1RFdPMzJyeWF1VzJQNVVrMXV1anp1YTF1ZFEwQWxXYTBCMmN6bG9uMVgzSm5oWEdEbXg4b0k?oc=5"
-    },
-    {
-      "playerId": "kento-shiogai",
-      "playerName": "塩貝 健人",
-      "publishedAt": "2026-11-24T08:00:00+00:00",
-      "date": "2026-11-24",
-      "title": "「痛恨のニュースだ」塩貝健人が左太もも裏の筋肉を負傷 重傷で当面離脱へ「重度の筋肉の損傷」…クラブが公式発表",
-      "publisher": "スポーツ報知",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCT1Z2QlRuSmVfUUxpcWVCeUxYQnRSWnpqRkhCTXEtbm40Y19Na3oyTWNLS05yVjdwYTNQbDFHenU4dVJvbWJHRXY4eXNMeDFWeXlhaExyaS0tN09iamJPSTR3?oc=5"
-    },
-    {
-      "playerId": "kento-shiogai",
-      "playerName": "塩貝 健人",
-      "publishedAt": "2026-11-24T08:00:00+00:00",
-      "date": "2026-11-24",
-      "title": "サッカー＝塩貝が重傷、左太もも裏痛める 復帰時期未定（ロイター）",
-      "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ENndUMkJBbzQ5Nk5IWVVkQ3lFaTlETVd1T2F2dndMeHI4MTVpOGZ1QURzenlISEo2aG9CT3R2Ym1iaGhJRWViRXgzRmFsMmt3clhIVjhaUllVX0lYQktWaHloUFdlcUk5VkFZQVpjUm9jS0F5LXdORmZRWGdFMUE?oc=5"
-    },
-    {
-      "playerId": "kento-shiogai",
-      "playerName": "塩貝 健人",
-      "publishedAt": "2026-11-24T08:00:00+00:00",
-      "date": "2026-11-24",
-      "title": "ウォルフスブルクFW塩貝健人が重度の筋損傷 クラブが発表、全治不明「当面は出場できない」",
-      "publisher": "日刊スポーツ",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVlRReFFtNVN6aTlzeUlMeXdBaUk4MTFUZXZzc09EYllHeVF2Z1VjOTlDZFdyUjZ2WnlqT1VWU0ZsQjFoQ1AwRVp5TzJiSTJERDloRWV3Z0FTeUJMV2dJWnpEM0JfeERQN01WT2c2MnE5TGM4SkHSAX5BVV95cUxNS2ZaSlhIZmdrNTB2YUcwUWJFVzEzSzd2SHY2a2VZanRsSUZpLWpfdDQwbUttN2l5Nk1mSlh2bnpSckV0VU5DU3F3RExSMHZ0Uk1YSEZlUnZHcV8wcFVsYTdpME1CY2Jrb1NjRXhES0hJM2FZV1hjMjZGbnFjMGc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zYjlYSER1amdyeGVmTENGelJyRmN3ZFJjeHBBWU1mOFRvamFfeDV4ckF4VEZxV0FCSjRWX3NmSUUyMzc1X1FkNEk1RFdPMzJyeWF1VzJQNVVrMXV1anp1YTF1ZFEwQWxXYTBCMmN6bG9uMVgzSm5oWEdEbXg4b0k?oc=5",
+      "publishedAt": "2026-11-23T02:05:26+00:00",
+      "date": "2026-11-23"
     },
     {
       "playerId": "koki-ogawa",
       "playerName": "小川 航基",
-      "publishedAt": "2026-11-21T08:00:00+00:00",
-      "date": "2026-11-21",
       "title": "日本代表FW小川航基が前半に負傷交代…町田と長崎はスコアレスドロー",
       "publisher": "ゲキサカ",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYYzVTbDhzakZsM3V1ci1vb0VtVkh4eHFvMVNFQ0Y0RkdsUllsN3FYYmZkTTVBSFRqUHJzd205Vi1WcVpPNnNvQ0puc19MZTZublRRME96bFpLWDdRcVRlWmxVUThGOGtyVXppQlhB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYYzVTbDhzakZsM3V1ci1vb0VtVkh4eHFvMVNFQ0Y0RkdsUllsN3FYYmZkTTVBSFRqUHJzd205Vi1WcVpPNnNvQ0puc19MZTZublRRME96bFpLWDdRcVRlWmxVUThGOGtyVXppQlhB?oc=5",
+      "publishedAt": "2026-11-21T08:00:00+00:00",
+      "date": "2026-11-21"
     }
-  ]
+  ],
+  "earliestFeedDates": {
+    "0437b29a901bc97e2c520d7ed732edbc3a9bae1dff9834e34eb20eb525cb6355": "2026-11-23T22:15:00+00:00",
+    "05fe441efd34dab8fdba99261e7ce21ac3a9a6f26e9997d7748299b5df013f04": "2026-11-21T08:00:00+00:00",
+    "0a443ce62f38a376c9a2992d698f2389df2284e6cc460621bd1771c207ce90d6": "2026-11-22T02:42:33+00:00",
+    "0b46b4ce96b8780f9697401fd65e05da6ddc1ef568015b62f95937957ecb226f": "2026-11-22T02:42:33+00:00",
+    "0c9cc9b2707806990ab7b991a96f0765eab67f14bcc9d7e2ebfe2d880c697593": "2026-11-24T08:00:00+00:00",
+    "0eada8384d35798f63b7eb5a15a8991ab41b359a86e7372b50ebcbb467de831c": "2026-11-29T22:51:19+00:00",
+    "0eb67d879589e92a2741914fd7be7554aa8edbe1c7663cd744220deb7949b0d3": "2026-11-23T05:41:00+00:00",
+    "11de1dd345f2a5ba0eae920609aacae4fdd9ee7300d89314fe4f17468726cc83": "2026-11-22T02:01:01+00:00",
+    "138b842ec633bdc88bd4731b7fc2eab67e28678d0d9da533f2aa97083f67987e": "2026-11-24T01:07:00+00:00",
+    "17fecc01b601cfce3b8cd37adccb0695b5f262e3b386f3d052ca41280ec7935a": "2026-11-24T08:00:00+00:00",
+    "18fdcb24a5a018481d5fb8ab306ad0c68be6839033272d97ffcdf51be4628aac": "2026-11-23T02:39:05+00:00",
+    "207ba73082485c7ead602dee59fa75922ba7f66215d8c504a810ba78cef66f9b": "2026-11-22T08:00:00+00:00",
+    "239ef96efdd7964db943824d877a4cf96003348650150d84c6c5baa58a59d2bf": "2026-11-21T08:00:00+00:00",
+    "242194be4e64a9233dccfce2db39f216fd8cdd6d74e3cce9547a9f45394be19b": "2026-11-21T09:35:48+00:00",
+    "267b36cf6569593d8ef5454347bff7d1825bcdd5183cb111b73db146975c699e": "2026-11-23T05:45:26+00:00",
+    "2b13cbaa7c393e863379bdbadf3bfdb420801e8dd29acc3325c022ec9c86480b": "2026-11-21T16:53:51+00:00",
+    "302f45ebf096b2392ae6dec0ecee115b5999de4e3655dfdb0bc02e671d14e214": "2026-11-27T08:30:00+00:00",
+    "384860788a8a731af04dfc78eb1d7298e7756464ada535ec2c9c21312081ee08": "2026-11-22T08:00:00+00:00",
+    "3950d880e3f4e825eeba22ff4ac6b79af17f06d88b81367d8d369de12b97fd00": "2026-12-01T12:03:30+00:00",
+    "3bdbed889859847aace05a4b00708941b6ffe4924c74e1269cc5e42a7351ae06": "2026-11-22T08:00:00+00:00",
+    "3cbc8b8da3c34340fdd9dd970c6c737705096d8cf7b419cf286a1ea359a9f08f": "2026-12-03T01:08:00+00:00",
+    "3ef32970322a0d72b2d629addeda415d175bb2313366c80117a38fda069d11d6": "2026-11-22T08:00:00+00:00",
+    "3fa7646d64d4f1ef6463f70c137e231f2ed0fe71223ebb3e9f98ae19b8502b25": "2026-12-02T14:00:32+00:00",
+    "407b35ffdb751f7da4ed3bd848a646bf2c5ffec56c0949dd9c98d25a313d6a5f": "2026-11-22T08:00:00+00:00",
+    "4091042d53c4ffacf027a10d993a44d35d89ed3081310a74706c29914885a285": "2026-11-22T04:48:00+00:00",
+    "44adb10dc5cb793047598d716d18cc60be5c1c91b6d64c923732d36f18f01737": "2026-11-25T23:07:59+00:00",
+    "47f50b4ae0b3f2f8c240b4665e483cdd350b677a799f08e104af246a0432a9a4": "2026-11-24T06:08:40+00:00",
+    "50b9d5d365fa676c13f0ebbc465f8690093d703a992f9538ab660ffb29f0fe09": "2026-11-22T04:43:02+00:00",
+    "529932b9ca29b416423331ac53ed9f2ef3bf7ba7bebc958f42c4d753cc4bfc6b": "2026-11-30T22:00:00+00:00",
+    "559b950905891d794c1770923e1819d1a85f71cc003d82e02bfaf0b2f60edf75": "2026-11-22T04:50:26+00:00",
+    "55b0cfe041e4a24cc06aabc1c1482b355ddabbc6fa27381328288c857f5d0afa": "2026-12-01T02:52:14+00:00",
+    "59b7825c6c08e8b831c883f8238b059ad1b07ec9a8f0700636f71c56a3920029": "2026-11-22T08:00:00+00:00",
+    "5c113731fbd4bb7c8db8c8695efc6ad00b902bede8b3c01f596b7b9fd8bb654f": "2026-12-03T01:09:01+00:00",
+    "5c98e38a911f3c7479bf1e06c0129d38c74705595532c0fe69d1f2f66bf0ded7": "2026-11-20T08:00:00+00:00",
+    "6a0003063756ce03d27e8fe6f1f8559a8f958d297366d12ed549f22607636c2b": "2026-11-30T08:01:18+00:00",
+    "6d12e590d8b43b0064f08df7bb24a24f1eca368c7c2db209a7258bccdc2c0012": "2026-11-29T23:56:00+00:00",
+    "7391b7f92e200f5ba623b0de892ab03869a2ddce6a857f4fba3c91053046c6a9": "2026-11-24T02:29:00+00:00",
+    "748114a21fc3bf32c029112681ce69ed3e175a192c7d18e3336418d92ea7fb63": "2026-11-23T22:35:00+00:00",
+    "74e533026f9088b5a2519ff6113823a3a2df66908c41efaa781920d0b5893158": "2026-12-01T02:52:16+00:00",
+    "854db1cdb60ea47714581e11ae37d43e0fc79d3a924baee8911bcef02c2dd8b9": "2026-11-22T08:00:00+00:00",
+    "85c6cb9c2b69e4cec49e5666d742e703e4cf1a187f0b4cc974d44ec9fcb3ba99": "2026-12-03T02:46:00+00:00",
+    "968f63fb90f0cf536155449ebeb217fc92e7480d22b0f6d9ca8e06b61bba7fc0": "2026-11-23T09:03:00+00:00",
+    "9a2180a3e9708b3f7c8c9be6fd3106711c99e39e682f97cf31d3f1c266b367fc": "2026-12-01T22:19:21+00:00",
+    "9fb784df0055c869f69a6ce08fbd0650a81382ff48f51defdc27a954c4ee3625": "2026-12-01T02:38:39+00:00",
+    "a818b3834292ff39576b6e677c7640076267d5f26521d5ac8d67b3f7b550c22c": "2026-11-22T08:00:00+00:00",
+    "aa93cd596024bd8647ea5b94bfc69cc9836de4e201fa98ad6b12b706c24c3ced": "2026-11-22T08:00:00+00:00",
+    "ae60205977b06968cc557aed32f97a792a352786b80c180c8029491349471ff4": "2026-11-26T03:26:00+00:00",
+    "afa301a19385432c1a776cc806b9d7ded40285ec5e6ea8aff53ab26bffc8fd28": "2026-11-21T08:00:00+00:00",
+    "bb06374937419b7ef3afe18ff3dc98b6bcebab9f52f9136ea83dfba16160b2c1": "2026-11-23T13:09:01+00:00",
+    "bbcec7b27ac8816c6a50a55df8502a601e4605bbfc4d4697678ad3ac1ba6c3e3": "2026-11-23T22:46:19+00:00",
+    "c369afca5ede066327675722968a5db2a58a317f78bab10714cd915204e437b7": "2026-12-01T07:18:23+00:00",
+    "c4a3b03657e3f86c2c8f2e348bb17faae478da40ac79bce3e6060b142501f7b5": "2026-11-23T22:35:45+00:00",
+    "c8b6a7de35cd86ee55569d3a8b10889d2ae1ffa3ace194c891833d6d591045ca": "2026-11-21T22:35:43+00:00",
+    "cf6cbe3ef99694a6a4a88ec698a22d385e4920829d84341c1f076fa200dec342": "2026-11-20T08:00:00+00:00",
+    "d6be2b2db9014ab144b09653807c4071d3a9f17364091e9d98fe77233b5688f3": "2026-12-03T02:46:38+00:00",
+    "d8dfba1177082166109dafb4d126179e7a79b975665ae926ac6678c2f2964719": "2026-12-03T01:51:50+00:00",
+    "daf89f27da63af8808f776f9adb81cddd93bc62567c32c209e4500066082a85b": "2026-11-22T08:00:00+00:00",
+    "ddf490943ce558da21ecc520986ce3cc3c84d781eb8af4a4178037c8e8af5773": "2026-11-23T03:32:12+00:00",
+    "e12d9664a4d8a0aa9fb713f62f40e3be24d0567430fe13d248c0102ac38752ea": "2026-12-01T03:05:51+00:00",
+    "e158050289da4de175e3fed4d4febc6fb114b8d9f38157f12bd6ca15752a494e": "2026-11-30T08:11:49+00:00",
+    "e9141bac357e87dfa5ec6e076fea90bbf8caade299870f824f50f8b4e505849f": "2026-11-22T08:00:00+00:00",
+    "ec929816e4747ca7e493f6216abc8a9380ca52d49320aeb274bf74fc5c86f07a": "2026-11-22T08:00:00+00:00",
+    "f3489ca6cb500de60230bc07a3452d31b6ead92200158c14db06ac8004748679": "2026-11-21T08:00:00+00:00",
+    "f3c7342141d0270aad184b20f7b785bf1799e79e755076801ce41d534396f3e5": "2026-11-23T23:36:37+00:00",
+    "f495c122c274576a6315581a90a321aaced8172abbc74e9c9723a042473fa1a9": "2026-11-23T08:00:00+00:00",
+    "fa97329304f1cc23bcb357ad03aca164c74384f7605ac7f87e29d8ecdbb86b3a": "2026-11-22T22:30:38+00:00",
+    "fb422445ead12e5330cc106bb02736b53b75b972af4f1237b1edae79ba00d140": "2026-11-21T15:14:00+00:00",
+    "fdbfd8bf7371e518724652b22e9ad682d6d40316f966620b8d7c1c223be5583a": "2026-11-23T02:05:26+00:00",
+    "ffd2764b4d2d160c6fe8aa4c800bbe47964a61c939a05d5f74c2785c9d4bda73": "2026-12-01T03:15:13+00:00"
+  }
 }
