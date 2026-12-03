@@ -7,6 +7,7 @@ Headlines are shown in the app as unverified reports, separate from confirmed re
 
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -32,20 +33,18 @@ WINDOW = 12   # characters after the player's name in which the fitness word mus
 TRAIL = 6     # a fitness word directly followed by another player's name belongs to that player
 
 
-def about_player(title, names, others):
+def about_player(title, name, others):
     """True when the headline's fitness news is about this player.
 
-    The player must be the first squad member named, the fitness word must follow the
-    name closely, and it must not lead straight into another player's name.
+    Require the full name of the first squad member mentioned, followed closely
+    by a fitness word that does not lead straight into another player's name.
     """
     text = NOT_FITNESS.sub("", compact(title))
-    positions = [text.find(name) for name in names if name in text]
-    if not positions:
+    start = text.find(name) if name else -1
+    if start < 0:
         return False
-    start = min(positions)
     if any(0 <= text.find(other) < start for other in others):
         return False
-    name = next(name for name in names if text.find(name) == start)
     end = start + len(name)
     segment = text[end:end + WINDOW]
     cut = min((segment.find(other) for other in others if other in segment), default=-1)
@@ -61,10 +60,47 @@ def about_player(title, names, others):
 JST = timezone(timedelta(hours=9))
 DAYS = 14
 PER_PLAYER = 3
+HISTORY_DAYS = 366
+# Known recycled report; the narrow title match does not block a new injury.
+# The underlying Parma announcement is dated 2025-11-09:
+# https://www.parmacalcio1913.com/en/main-news/bollettino-medico-le-condizioni-di-zion-suzuki/
+KNOWN_OLD_STORIES = {
+    "zion-suzuki": ("鈴木彩艶、骨折で長期離脱の影響は？日本代表とパルマのセリエA残留にどう響くのか",),
+}
 
 
 def compact(value):
     return re.sub(r"\s+", "", unicodedata.normalize("NFKC", value or ""))
+
+
+def known_old_story(player_id, title):
+    return any(compact(story) in compact(title) for story in KNOWN_OLD_STORIES.get(player_id, ()))
+
+
+def headline_key(player_id, title):
+    key = player_id + "\n" + compact(title).casefold()
+    return sha256(key.encode("utf-8")).hexdigest()
+
+
+def date_string(value):
+    return value.astimezone(timezone.utc).isoformat(timespec="seconds")
+
+
+def remember_date(history, key, published):
+    value = date_string(published)
+    history[key] = min(history.get(key, value), value)
+
+
+def load_history(previous, now):
+    cutoff = date_string(now - timedelta(days=HISTORY_DAYS))
+    history = {key: value for key, value in previous.get("earliestFeedDates", {}).items()
+               if value >= cutoff}
+    # Migrate entries produced before the history field existed.
+    for row in previous.get("items", []):
+        if row["publishedAt"] >= cutoff and not known_old_story(row["playerId"], row["title"]):
+            remember_date(history, headline_key(row["playerId"], row["title"]),
+                          datetime.fromisoformat(row["publishedAt"]))
+    return history
 
 
 def players():
@@ -90,9 +126,8 @@ def fetch(query, retry=True):
         raise
 
 
-def headlines(player, now, others):
+def headlines(player, now, others, history):
     name = compact(player["name"])
-    family = player["name"].split()[0] if " " in player["name"] else name[:2]
     root = ET.fromstring(fetch(f'"{name}" {KEYWORDS} when:{DAYS}d'))
     items = []
     for item in root.iter("item"):
@@ -109,21 +144,31 @@ def headlines(player, now, others):
         parts = urlsplit(link)
         if parts.scheme != "https" or parts.hostname != "news.google.com":
             continue
-        if published < now - timedelta(days=DAYS) or published > now + timedelta(hours=1):
+        if published.tzinfo is None or not now - timedelta(days=HISTORY_DAYS) <= published <= now + timedelta(hours=1):
             continue
-        # The headline itself must name the player and mention fitness.
-        if not about_player(title, [name, compact(family)], others):
+        # A search result may instead concern a different person with the same surname.
+        if not about_player(title, name, others) or known_old_story(player["id"], title):
             continue
+        key = headline_key(player["id"], title)
+        # The RSS timestamp is not proof of original publication. Remember the
+        # earliest observed RSS timestamp for an identical headline.
+        remember_date(history, key, published)
         items.append({
             "playerId": player["id"],
             "playerName": player["name"],
-            "publishedAt": published.astimezone(timezone.utc).isoformat(timespec="seconds"),
-            "date": published.astimezone(JST).date().isoformat(),
+            "key": key,
             "title": title,
             "publisher": publisher or "ニュース",
             "url": link,
         })
-    items.sort(key=lambda row: row["publishedAt"], reverse=True)
+    eligible = []
+    for row in items:
+        earliest = datetime.fromisoformat(history[row.pop("key")])
+        if earliest >= now - timedelta(days=DAYS):
+            row["publishedAt"] = date_string(earliest)
+            row["date"] = earliest.astimezone(JST).date().isoformat()
+            eligible.append(row)
+    items = sorted(eligible, key=lambda row: row["publishedAt"], reverse=True)
     picked, seen = [], set()
     for row in items:
         key = compact(row["title"])[:24]
@@ -140,11 +185,13 @@ def main():
     now = datetime.now(timezone.utc)
     previous = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
     collected, failures = [], 0
+    history = load_history(previous, now)
     roster = players()
     for player in roster:
         try:
             others = [compact(row["name"].split()[0]) for row in roster if row["id"] != player["id"] and " " in row["name"]]
-            collected.extend(headlines(player, now, [name for name in others if name != compact(player["name"].split()[0])]))
+            other_names = [name for name in others if name != compact(player["name"].split()[0])]
+            collected.extend(headlines(player, now, other_names, history))
         except (URLError, OSError, ET.ParseError) as error:
             failures += 1
             print(f"{player['name']}: {error}", file=sys.stderr)
@@ -153,10 +200,11 @@ def main():
         print("Google News could not be reached; previous headlines were kept.", file=sys.stderr)
         return 1
     collected.sort(key=lambda row: row["publishedAt"], reverse=True)
-    if collected == previous.get("items"):
+    if collected == previous.get("items") and history == previous.get("earliestFeedDates"):
         print("Injury headlines are unchanged.")
         return 0
-    payload = {"checkedAt": now.isoformat(timespec="seconds"), "windowDays": DAYS, "items": collected}
+    payload = {"checkedAt": date_string(now), "windowDays": DAYS, "items": collected,
+               "earliestFeedDates": dict(sorted(history.items()))}
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(collected)} injury headlines for {len({row['playerId'] for row in collected})} players.")
     return 0
