@@ -1,7 +1,43 @@
 {
-  "checkedAt": "2026-12-02T23:39:11+00:00",
+  "checkedAt": "2026-12-03T06:00:13+00:00",
   "windowDays": 14,
   "items": [
+    {
+      "playerId": "zion-suzuki",
+      "playerName": "鈴木 彩艶",
+      "publishedAt": "2026-12-03T03:44:00+00:00",
+      "date": "2026-12-03",
+      "title": "U-15日本女子代表、GK佐藤次美を追加招集 GK鈴木智菜は怪我のため離脱",
+      "publisher": "au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UZS1sTjBPSHpZZTJDQTQ4QTZCWXlHWW1ocjZobE5neXc3Z24zbndWSXF0NGFyUGY2a2xScmJDR2h0UHpJcGs3anFrUkQxYnRiU1JsSG5ZTTlHNGk3c3hJT19FUkJHLURFbkhuMmdR?oc=5"
+    },
+    {
+      "playerId": "ritsu-doan",
+      "playerName": "堂安 律",
+      "publishedAt": "2026-12-03T03:00:22+00:00",
+      "date": "2026-12-03",
+      "title": "フランクフルトMF堂安律が負傷欠場…シュトゥットガルト戦で足首をひねる",
+      "publisher": "ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IaVh3YXRrRFA5ZHp2WHhjYlRBTTB2d2tsMFJxMTNoTGhzeFphTFlPMDJaUWEyMzJpYm1zVC03TzFHeVZqdk1MbEpzTHFjS2xVRVBDSzNpQ0xZZHpkcWtWODJEeXM1ZGJ4Q0hQZjJINFBoRkZpcVl2U2MtVQ?oc=5"
+    },
+    {
+      "playerId": "ritsu-doan",
+      "playerName": "堂安 律",
+      "publishedAt": "2026-12-03T01:51:50+00:00",
+      "date": "2026-12-03",
+      "title": "堂安律が負傷でドルトムント戦欠場…直前のリーグ戦で足を痛めるの写真",
+      "publisher": "ゲキサカ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jWU5TNlRJSWUtaW5XRFkzWFg2VC1SQm1yaEFfU0hZVGY2UE9MWGJiOExmUS1HRjZMWHlXNm96MUg3ZFlxd2drWjF3eGxHdWdYMFNqalJ2YWVhcTI2dkE?oc=5"
+    },
+    {
+      "playerId": "takefusa-kubo",
+      "playerName": "久保 建英",
+      "publishedAt": "2026-12-02T14:00:32+00:00",
+      "date": "2026-12-02",
+      "title": "ソシエダMF久保建英3試合ぶり先発復帰も現地評価は真っ二つ スペイン紙は「後半は存在感を失った」と指摘、一方で改善を評価する声も",
+      "publisher": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORER0T0JReXRuWU5EbmxpbVVpNXBGRlBZaGVOeUNqNFhjS1htdlpLVFo4bGNKX1B1eElrd2YxaWNES3ZvU2daT3NFODZZVUtsMjFnQ0ppMlJXQjdZNHdRRDJaWUJDcDZFMzc3dTRCZmh0M2Z1bXoxTkc2TFlaSkxpb1laN0JYaGdZSlFxbkxYQWRBM1J1MC0yMtIBlAFBVV95cUxPeHEzY3hnZDBXeDFFLWE3OFFzUXZZbkVNZkVJQ0wyeTFOV2NSUFQ4Ynp0SC1ubktyTUFIZlZLNTN1eHdMV2VMam12dkdtUl8waTZ0UVBRNkZBREFuelpRYzI0ZmF2WGMzSEl6NzhfRVFuN2xYR0JLTGZKem1QRjFFbG9xTkRmRkhhQVFicDlkOUpFbjRL?oc=5"
+    },
     {
       "playerId": "kaishu-sano",
       "playerName": "佐野 海舟",
@@ -48,15 +84,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXdGR0RYWUhodGxBXzc0SUs5UUdrdThxOWZvWE0tUE9SX184SXI3a3hxMl9iOUZMamlpXzFPb1NrdklJY1BfTVdWdl9tNmswRGNZZHF4MWQ0emJYOEFrOGt1QnVESFprNENDaG5COWxETmlKanJnM2IzVFdfVmJTcU9NdzVSY2I5Njlta0x3?oc=5"
     },
     {
-      "playerId": "ayase-ueda",
-      "playerName": "上田 綺世",
-      "publishedAt": "2026-11-30T22:19:31+00:00",
-      "date": "2026-12-01",
-      "title": "「叫んじゃいました！」上田綺世、復帰後初ゴールにファン驚がく 「復帰から早すぎ！」「これからもワクワクさせてよ」と祝福の声",
-      "publisher": "UQライフ",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORjVJd2QtM0RvNVlIQXJSckVLT3RrWlJEa3hGeWRaQXNENFFqemNsc3pVQ3ozcm9hT1JzX2VZYUx0QVdOMU84MWFMcExGTFdlTkRReENCejB2SE9wZEZTcTQ2TFo2OUN2Z3N6TjNXV0VGVFA0b3NLNUdCZlRodXQwWGRBcw?oc=5"
-    },
-    {
       "playerId": "takefusa-kubo",
       "playerName": "久保 建英",
       "publishedAt": "2026-11-30T08:11:49+00:00",
@@ -68,20 +95,11 @@
     {
       "playerId": "takefusa-kubo",
       "playerName": "久保 建英",
-      "publishedAt": "2026-11-30T07:57:59+00:00",
+      "publishedAt": "2026-11-30T08:01:18+00:00",
       "date": "2026-11-30",
       "title": "【動画】「非常に心配だ」久保建英の先発復帰に現地紙辛辣…交代出場の19歳がゴール",
       "publisher": "Sporting News JP",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakZBNGxlVS1vYlhCVU5LdV90dXRNYS1MYUZhSVlJTEFOTkJaYlJZd3lwdFdrUWdtVU40ZkJYb1lwSzExRFUteGFOWjB6aXQ0bkJzU1RPcExCeWtWVDAwdEFiMU1ya2FhbVN1TzQ5ZVB6VnZxQzBxUnpkcjJTRkQ1WVdhM01qS1FfQTM2LWFTRDFIMFRGSnNMV2tuY1pZUEdPUnBZYjBBQno?oc=5"
-    },
-    {
-      "playerId": "takefusa-kubo",
-      "playerName": "久保 建英",
-      "publishedAt": "2026-11-30T05:48:45+00:00",
-      "date": "2026-11-30",
-      "title": "久保建英、ソシエダで先発復帰も不発に終わる「とても痛々しかった…非常に懸念される」と現地憂慮",
-      "publisher": "Qoly",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Zd0hWQU5wdE9QSlpCU2ZaSGlsUDE0VUJDaHNFdU1KcVl5aDRxaUJIeTdSZ2ZqTll3eGJIbndoT0JKZ3NsY3c5dzlESzg4NjlQSGc?oc=5"
     },
     {
       "playerId": "zion-suzuki",
@@ -91,24 +109,6 @@
       "title": "鈴木彩艶、骨折で長期離脱の影響は？ 日本代表とパルマのセリエA残留にどう響くのか #エキスパートトピ",
       "publisher": "Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWI3bnh0eWpMNXN1R3BtanRiQmg3R2FzYTlqblVpWUdwVS1RR3lNX1VGYUU4dHZUT0g5LVJ6emVoTFZTSFUyV0pwZ2NZS01SVkxrSEs4bFRtM2JQRVFuNlB1TVZaQzZVMGZxZEMtazBoQkxUOUpyWkRUTHZPVFZBazVDZUI0dnJlZmJyTjl3?oc=5"
-    },
-    {
-      "playerId": "ayase-ueda",
-      "playerName": "上田 綺世",
-      "publishedAt": "2026-11-27T08:30:00+00:00",
-      "date": "2026-11-27",
-      "title": "上田綺世、バイエルン戦で復帰後初ゴール リールは逆転でCL今季初勝利",
-      "publisher": "テレ朝NEWS",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41b0JPU2pKQ2J4SHFDZXcxMFc5NEQwRjhRTUJreHEwYmdoRThhTEtjYnNfbnA1aGVGc2YxdGxmcEFCbXhBX09JSEk4VWtmOG04OENKQi1iUy0tdURKREZ2VUJTU2wtZHZrLWRfUXhTOVE?oc=5"
-    },
-    {
-      "playerId": "ayase-ueda",
-      "playerName": "上田 綺世",
-      "publishedAt": "2026-11-26T20:00:00+00:00",
-      "date": "2026-11-27",
-      "title": "リール・上田綺世 復帰後初先発で同点弾！ＣＬ通算４点目 強豪Ｂミュンヘンに逆転星呼んだ「これから軌道に乗ってくる」",
-      "publisher": "デイリースポーツ",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qMjFDV2NLYjhJalgxN0J2aHFfc0dlaFpuZzY2ck93NDVFeVBweFpnWkdlSXRnQ0JMTnpkV1lnajUtd3BVcFhteFFjRnBwakV0YzdISUN3cUY1Y2xFUWczSFNidHhwTkEwWGc?oc=5"
     },
     {
       "playerId": "koki-machida",
@@ -125,8 +125,17 @@
       "publishedAt": "2026-11-24T08:00:00+00:00",
       "date": "2026-11-24",
       "title": "「痛恨のニュースだ」塩貝健人が左太もも裏の筋肉を負傷 重傷で当面離脱へ「重度の筋肉の損傷」…クラブが公式発表",
-      "publisher": "スポーツブル",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8xX2cwMERTeUFaU21LQU9yM1RPSUV0bW1XMDRJZWw0NkN5aVlmejlhRVh4M2Y1X00zd1o1V0ExUm1OZjdmVUdV?oc=5"
+      "publisher": "スポーツ報知",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCT1Z2QlRuSmVfUUxpcWVCeUxYQnRSWnpqRkhCTXEtbm40Y19Na3oyTWNLS05yVjdwYTNQbDFHenU4dVJvbWJHRXY4eXNMeDFWeXlhaExyaS0tN09iamJPSTR3?oc=5"
+    },
+    {
+      "playerId": "kento-shiogai",
+      "playerName": "塩貝 健人",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "date": "2026-11-24",
+      "title": "サッカー＝塩貝が重傷、左太もも裏痛める 復帰時期未定（ロイター）",
+      "publisher": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ENndUMkJBbzQ5Nk5IWVVkQ3lFaTlETVd1T2F2dndMeHI4MTVpOGZ1QURzenlISEo2aG9CT3R2Ym1iaGhJRWViRXgzRmFsMmt3clhIVjhaUllVX0lYQktWaHloUFdlcUk5VkFZQVpjUm9jS0F5LXdORmZRWGdFMUE?oc=5"
     },
     {
       "playerId": "kento-shiogai",
@@ -136,15 +145,6 @@
       "title": "ウォルフスブルクFW塩貝健人が重度の筋損傷 クラブが発表、全治不明「当面は出場できない」",
       "publisher": "日刊スポーツ",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVlRReFFtNVN6aTlzeUlMeXdBaUk4MTFUZXZzc09EYllHeVF2Z1VjOTlDZFdyUjZ2WnlqT1VWU0ZsQjFoQ1AwRVp5TzJiSTJERDloRWV3Z0FTeUJMV2dJWnpEM0JfeERQN01WT2c2MnE5TGM4SkHSAX5BVV95cUxNS2ZaSlhIZmdrNTB2YUcwUWJFVzEzSzd2SHY2a2VZanRsSUZpLWpfdDQwbUttN2l5Nk1mSlh2bnpSckV0VU5DU3F3RExSMHZ0Uk1YSEZlUnZHcV8wcFVsYTdpME1CY2Jrb1NjRXhES0hJM2FZV1hjMjZGbnFjMGc?oc=5"
-    },
-    {
-      "playerId": "kento-shiogai",
-      "playerName": "塩貝 健人",
-      "publishedAt": "2026-11-24T01:10:59+00:00",
-      "date": "2026-11-24",
-      "title": "｢当面の間欠場する｣ヴォルフスブルクFW塩貝健人、左太腿裏の重傷で離脱へ。ドイツ紙は年内の復帰は厳しいと報道",
-      "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmw2SGlPMkZlS2lCVkQyUEo3V2E1NTRTZjFRRGtZYTktR2ZoMUdwdjlHYlI4VDdFeGtyY1ZacUxsd3ZfQml5c1V1Z2lmcTY1NHV0cDN2VDlxTFhBT3lpOWZZaUtFT0dLS3hySDU5amExQ0E3bWVEb3FEemtJZUtMcVh5X21qX2JmWlc0OWxR?oc=5"
     },
     {
       "playerId": "koki-ogawa",
