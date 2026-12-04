@@ -1,7 +1,16 @@
 {
-  "checkedAt": "2026-12-04T04:56:25+00:00",
+  "checkedAt": "2026-12-04T10:42:42+00:00",
   "windowDays": 14,
   "items": [
+    {
+      "playerId": "takehiro-tomiyasu",
+      "playerName": "冨安 健洋",
+      "title": "冨安健洋の復帰時期は？「出場できるか不透明な状況が続いている」",
+      "publisher": "Football Tribe",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FdUlNUVZ3Tm1MZThkTm9EZUxtQnAtVG0tcXhRSlFpcjlIbTk0elMxd3NEcFl0WUdnd0FnQWpyTDgyZEtLcE5WNGVBV2ExbGJPc0I5Mkp0cndlUFJGU0FRMw?oc=5",
+      "publishedAt": "2026-12-04T10:39:00+00:00",
+      "date": "2026-12-04"
+    },
     {
       "playerId": "ritsu-doan",
       "playerName": "堂安 律",
@@ -54,15 +63,6 @@
       "publisher": "Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wdE05T3hzRWpxR0RGNFllVVhCaWFIZkRLUk1xLTVrNll2ZmlhS1VJTU5xcE1paTd6NjZPOFZ1djViemx6WkUtaDBtS0N3NHpldThCS2EwREE1UFUtTEZuWnVLOS04NHl2TFBQZ1BGMHh0N3I2MTJHQWRqcUNLZXc?oc=5",
       "publishedAt": "2026-12-01T07:18:23+00:00",
-      "date": "2026-12-01"
-    },
-    {
-      "playerId": "takehiro-tomiyasu",
-      "playerName": "冨安 健洋",
-      "title": "冨安健洋、ついに古傷の負傷から復帰へ！「明日の合流は時期尚早だが…」とパレス新監督が注目発言",
-      "publisher": "Qoly",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9nbjMzelJ0MUdkMVdTZi1BX1RXS2thcjlxdXR6bENpVVdMVjJVNlZDdlBfR3F2ekttYWJTREZ6bDI?oc=5",
-      "publishedAt": "2026-12-01T03:15:13+00:00",
       "date": "2026-12-01"
     },
     {
@@ -151,7 +151,7 @@
       "playerName": "塩貝 健人",
       "title": "｢当面の間欠場する｣ヴォルフスブルクFW塩貝健人、左太腿裏の重傷で離脱へ。ドイツ紙は年内の復帰は厳しいと報道",
       "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtX2ZPNGV2ZjdMMUVaNGl2S1YtYmFNN3M0UEFJVGZEa1ptNm53eHNTQ21ackRiMGo5aTI2d3FXWkd2WFVzSzlZMlZRUHdpSVQ3UEplbHc2TVZJOFNVM1pQcTMtOVpMaHpCc1pKbGdSbnJpVTZqNllRY3JoRnFQWG8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmw2SGlPMkZlS2lCVkQyUEo3V2E1NTRTZjFRRGtZYTktR2ZoMUdwdjlHYlI4VDdFeGtyY1ZacUxsd3ZfQml5c1V1Z2lmcTY1NHV0cDN2VDlxTFhBT3lpOWZZaUtFT0dLS3hySDU5amExQ0E3bWVEb3FEemtJZUtMcVh5X21qX2JmWlc0OWxR?oc=5",
       "publishedAt": "2026-11-24T01:07:00+00:00",
       "date": "2026-11-24"
     },
@@ -211,6 +211,7 @@
     "47f50b4ae0b3f2f8c240b4665e483cdd350b677a799f08e104af246a0432a9a4": "2026-11-24T06:08:40+00:00",
     "49163df671c0cef3f5e0bd257fac9c12252a2cd58f9018ebd29ef6461582a2f0": "2026-11-22T08:00:00+00:00",
     "50b9d5d365fa676c13f0ebbc465f8690093d703a992f9538ab660ffb29f0fe09": "2026-11-22T04:43:02+00:00",
+    "5141bebf023431edebffa90c542b901d8cd1a5e390be7e6bd6837665e1245c12": "2026-11-22T22:30:00+00:00",
     "529932b9ca29b416423331ac53ed9f2ef3bf7ba7bebc958f42c4d753cc4bfc6b": "2026-11-30T22:00:00+00:00",
     "54ac239e70f3b4fa86768b549e2d9dfbadbe39fe78c3cc3d6ad35d555c2c88e4": "2026-11-21T08:00:00+00:00",
     "559b950905891d794c1770923e1819d1a85f71cc003d82e02bfaf0b2f60edf75": "2026-11-22T04:50:26+00:00",
@@ -230,6 +231,7 @@
     "874a3693fde056db61f01fb2a179b1271ad3c1f9053f103d0c1728f32912f242": "2026-12-03T13:40:10+00:00",
     "968f63fb90f0cf536155449ebeb217fc92e7480d22b0f6d9ca8e06b61bba7fc0": "2026-11-23T09:03:00+00:00",
     "9a2180a3e9708b3f7c8c9be6fd3106711c99e39e682f97cf31d3f1c266b367fc": "2026-12-01T22:19:21+00:00",
+    "9c8446f7d41b4e55df2bdf5ac872f62576220503f98432aab891235ffebc9f5c": "2026-12-04T10:39:00+00:00",
     "9fb784df0055c869f69a6ce08fbd0650a81382ff48f51defdc27a954c4ee3625": "2026-12-01T02:38:39+00:00",
     "a5b7ac3694ffa6db080f5dbc80bb1497d54872f5bd12fe2e40726a22655b17bc": "2026-11-21T21:01:42+00:00",
     "a818b3834292ff39576b6e677c7640076267d5f26521d5ac8d67b3f7b550c22c": "2026-11-21T21:40:47+00:00",
