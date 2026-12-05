@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T04:43:51+00:00",
+  "checkedAt": "2026-12-05T10:41:06+00:00",
   "windowDays": 14,
   "items": [
     {
@@ -66,15 +66,6 @@
       "date": "2026-12-02"
     },
     {
-      "playerId": "kaishu-sano",
-      "playerName": "佐野 海舟",
-      "title": "【今日のキッカー】佐野海舟、練習欠席は負傷ではなく負荷管理 。他",
-      "publisher": "タグマ！",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sTGVUMkZqSVJGNl9leXpBbTFZYVlxY0FmbS1sbGpyTld4YUxzeS1vUFpERjh6SUhkVFU0azl2cnYzZjVkUjlxZEc0bUs2OXFqdGRnTHl5c1IxcUFKdUhidg?oc=5",
-      "publishedAt": "2026-12-01T22:19:21+00:00",
-      "date": "2026-12-02"
-    },
-    {
       "playerId": "kento-shiogai",
       "playerName": "塩貝 健人",
       "title": "塩貝健人選手の負傷離脱の報道について、どう思いますか？（みんなの意見）のコメント一覧",
@@ -131,9 +122,9 @@
     {
       "playerId": "ayase-ueda",
       "playerName": "上田 綺世",
-      "title": "上田綺世、バイエルン戦で復帰後初ゴール リールは逆転でCL今季初勝利 (テレビ朝日系（ANN）)",
+      "title": "上田綺世、バイエルン戦で復帰後初ゴール リールは逆転でCL今季初勝利（テレビ朝日系（ANN））",
       "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMExCdmw1UHFfVi1XcVZnLUZJZ3RIUGdxbXk2d2FPREItVC1heHVTRy12TEx5bE50anNtdHlrYll3RTNxejBoUTl5SWdsSk80ZGozYWdiNFNGc011dzVhZnZrejB2S0tvNUstZDA1UVJZZUNvbGlaMXp4bUEzTzVDb0RDN1JmTHRZakxabXhn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zODRYTzZLYzlqR2R0SWh6TlJPWld6dnc3ZDNPU3V6ZVk4M2F6NE5mcnliYU42dGRJY0tIc3dIcGdRYTRCNGxjT1hDajBqUUI3MHoxTHJiTkd2VDRXSHBEekRGNENxUWw1QXdWTVJWc0lLVzF5S3NvaG5Dd0E2UlU?oc=5",
       "publishedAt": "2026-11-27T08:33:16+00:00",
       "date": "2026-11-27"
     },
@@ -172,15 +163,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zYjlYSER1amdyeGVmTENGelJyRmN3ZFJjeHBBWU1mOFRvamFfeDV4ckF4VEZxV0FCSjRWX3NmSUUyMzc1X1FkNEk1RFdPMzJyeWF1VzJQNVVrMXV1anp1YTF1ZFEwQWxXYTBCMmN6bG9uMVgzSm5oWEdEbXg4b0k?oc=5",
       "publishedAt": "2026-11-23T02:05:26+00:00",
       "date": "2026-11-23"
-    },
-    {
-      "playerId": "koki-ogawa",
-      "playerName": "小川 航基",
-      "title": "日本代表FW小川航基が前半に負傷交代…町田と長崎はスコアレスドロー",
-      "publisher": "ゲキサカ",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYYzVTbDhzakZsM3V1ci1vb0VtVkh4eHFvMVNFQ0Y0RkdsUllsN3FYYmZkTTVBSFRqUHJzd205Vi1WcVpPNnNvQ0puc19MZTZublRRME96bFpLWDdRcVRlWmxVUThGOGtyVXppQlhB?oc=5",
-      "publishedAt": "2026-11-21T08:00:00+00:00",
-      "date": "2026-11-21"
     }
   ],
   "earliestFeedDates": {
@@ -271,6 +253,7 @@
     "e12d9664a4d8a0aa9fb713f62f40e3be24d0567430fe13d248c0102ac38752ea": "2026-12-01T03:05:51+00:00",
     "e158050289da4de175e3fed4d4febc6fb114b8d9f38157f12bd6ca15752a494e": "2026-11-30T08:11:49+00:00",
     "e487d6315b4fae50203a30b5e174459fd5fe6a9e114c1bb31ad66daff43c4ebf": "2026-11-27T08:30:00+00:00",
+    "e51a2f5ae306e7dd5caaebc0a6195d664a960ff4faf5091e0c139a979a31b663": "2026-11-22T08:00:00+00:00",
     "e9141bac357e87dfa5ec6e076fea90bbf8caade299870f824f50f8b4e505849f": "2026-11-22T08:00:00+00:00",
     "ea016c4b6a56a0799ea539041be42dfcba708942d26bc2742f7c7ef05571ff0e": "2026-12-03T13:40:45+00:00",
     "ec929816e4747ca7e493f6216abc8a9380ca52d49320aeb274bf74fc5c86f07a": "2026-11-22T00:05:20+00:00",
