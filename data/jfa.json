@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-04T04:56:21Z",
+  "checkedAt": "2026-12-05T04:43:47Z",
   "feeds": {
     "schedule": {
       "status": "ok",
-      "checkedAt": "2026-12-04T04:56:21Z"
+      "checkedAt": "2026-12-05T04:43:47Z"
     },
     "callups": {
       "status": "ok",
-      "checkedAt": "2026-12-04T04:56:21Z"
+      "checkedAt": "2026-12-05T04:43:47Z"
     },
     "results": {
       "status": "ok",
-      "checkedAt": "2026-12-04T04:56:21Z"
+      "checkedAt": "2026-12-05T04:43:47Z"
     }
   },
   "fixtures": [
