@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-05T10:41:06+00:00",
+  "checkedAt": "2026-12-05T22:29:28+00:00",
   "reports": [
     {
       "playerId": "kaoru-mitoma",
       "playerName": "三笘 薫",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "club": "ブライトン",
-      "clubAsOf": "2026-12-05",
+      "clubAsOf": "2026-12-06",
       "league": "プレミアリーグ",
       "source": {
         "label": "プレミアリーグ公式FPLデータ",
@@ -23,9 +23,9 @@
     {
       "playerId": "kaoru-mitoma",
       "playerName": "三笘 薫",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "club": "ブライトン",
-      "clubAsOf": "2026-12-05",
+      "clubAsOf": "2026-12-06",
       "league": "プレミアリーグ",
       "source": {
         "label": "プレミアリーグ公式FPLデータ",
@@ -38,9 +38,9 @@
     {
       "playerId": "hidemasa-morita",
       "playerName": "守田 英正",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "club": "Hull City",
-      "clubAsOf": "2026-12-05",
+      "clubAsOf": "2026-12-06",
       "league": "プレミアリーグ",
       "source": {
         "label": "プレミアリーグ公式FPLデータ",
@@ -57,9 +57,9 @@
     {
       "playerId": "hidemasa-morita",
       "playerName": "守田 英正",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "club": "Hull City",
-      "clubAsOf": "2026-12-05",
+      "clubAsOf": "2026-12-06",
       "league": "プレミアリーグ",
       "source": {
         "label": "プレミアリーグ公式FPLデータ",
@@ -72,9 +72,9 @@
     {
       "playerId": "zion-suzuki",
       "playerName": "鈴木 彩艶",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "club": "アストン・ヴィラ",
-      "clubAsOf": "2026-12-05",
+      "clubAsOf": "2026-12-06",
       "league": "プレミアリーグ",
       "source": {
         "label": "プレミアリーグ公式FPLデータ",
@@ -83,17 +83,17 @@
       "type": "club",
       "scope": "season",
       "title": "2026/27 プレミアリーグの累計",
-      "summary": "アストン・ヴィラでリーグ戦1080分出場、0得点、0アシスト。",
-      "minutes": 1080,
+      "summary": "アストン・ヴィラでリーグ戦1170分出場、0得点、0アシスト。",
+      "minutes": 1170,
       "goals": 0,
       "assists": 0
     },
     {
       "playerId": "ao-tanaka",
       "playerName": "田中 碧",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "club": "リーズ・ユナイテッド",
-      "clubAsOf": "2026-12-05",
+      "clubAsOf": "2026-12-06",
       "league": "プレミアリーグ",
       "source": {
         "label": "プレミアリーグ公式FPLデータ",
@@ -102,17 +102,17 @@
       "type": "club",
       "scope": "season",
       "title": "2026/27 プレミアリーグの累計",
-      "summary": "リーズ・ユナイテッドでリーグ戦832分出場、0得点、2アシスト。",
-      "minutes": 832,
+      "summary": "リーズ・ユナイテッドでリーグ戦907分出場、0得点、2アシスト。",
+      "minutes": 907,
       "goals": 0,
       "assists": 2
     },
     {
       "playerId": "daizen-maeda",
       "playerName": "前田 大然",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "club": "イプスウィッチ・タウン",
-      "clubAsOf": "2026-12-05",
+      "clubAsOf": "2026-12-06",
       "league": "プレミアリーグ",
       "source": {
         "label": "プレミアリーグ公式FPLデータ",
@@ -121,17 +121,17 @@
       "type": "club",
       "scope": "season",
       "title": "2026/27 プレミアリーグの累計",
-      "summary": "イプスウィッチ・タウンでリーグ戦565分出場、1得点、0アシスト。",
-      "minutes": 565,
+      "summary": "イプスウィッチ・タウンでリーグ戦591分出場、1得点、0アシスト。",
+      "minutes": 591,
       "goals": 1,
       "assists": 0
     },
     {
       "playerId": "daichi-kamada",
       "playerName": "鎌田 大地",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "club": "クリスタル・パレス",
-      "clubAsOf": "2026-12-05",
+      "clubAsOf": "2026-12-06",
       "league": "プレミアリーグ",
       "source": {
         "label": "プレミアリーグ公式FPLデータ",
@@ -140,17 +140,17 @@
       "type": "club",
       "scope": "season",
       "title": "2026/27 プレミアリーグの累計",
-      "summary": "クリスタル・パレスでリーグ戦1128分出場、1得点、3アシスト。",
-      "minutes": 1128,
+      "summary": "クリスタル・パレスでリーグ戦1218分出場、1得点、3アシスト。",
+      "minutes": 1218,
       "goals": 1,
       "assists": 3
     },
     {
       "playerId": "takehiro-tomiyasu",
       "playerName": "冨安 健洋",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "club": "クリスタル・パレス",
-      "clubAsOf": "2026-12-05",
+      "clubAsOf": "2026-12-06",
       "league": "プレミアリーグ",
       "source": {
         "label": "プレミアリーグ公式FPLデータ",
@@ -167,9 +167,9 @@
     {
       "playerId": "takehiro-tomiyasu",
       "playerName": "冨安 健洋",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "club": "クリスタル・パレス",
-      "clubAsOf": "2026-12-05",
+      "clubAsOf": "2026-12-06",
       "league": "プレミアリーグ",
       "source": {
         "label": "プレミアリーグ公式FPLデータ",
@@ -182,9 +182,9 @@
     {
       "playerId": "tatsuhiro-sakamoto",
       "playerName": "坂元 達裕",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "club": "Coventry City",
-      "clubAsOf": "2026-12-05",
+      "clubAsOf": "2026-12-06",
       "league": "プレミアリーグ",
       "source": {
         "label": "プレミアリーグ公式FPLデータ",
@@ -193,8 +193,8 @@
       "type": "club",
       "scope": "season",
       "title": "2026/27 プレミアリーグの累計",
-      "summary": "Coventry Cityでリーグ戦641分出場、2得点、0アシスト。",
-      "minutes": 641,
+      "summary": "Coventry Cityでリーグ戦731分出場、2得点、0アシスト。",
+      "minutes": 731,
       "goals": 2,
       "assists": 0
     }
