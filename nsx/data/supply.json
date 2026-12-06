@@ -1,6 +1,6 @@
 {
   "listVersion": 2,
-  "checkedAt": "2026-12-06T06:11+09:00",
+  "checkedAt": "2026-12-07T06:12+09:00",
   "ok": true,
   "sources": [
     {
@@ -9,7 +9,7 @@
       "url": "https://www.honda.co.jp/heritage-works/parts/nsx/parts-catalog/",
       "hash": "cf4d41f7a62b5a4755cc334a82248be014af541b927e7bda8a36a68882391292",
       "changedAt": "2026-11-24",
-      "lastOk": "2026-12-06T06:11+09:00",
+      "lastOk": "2026-12-07T06:12+09:00",
       "documents": [
         "https://www.honda.co.jp/heritage-works/parts/nsx/parts-catalog/download/nsx_parts-catalog_11SL01J3.pdf",
         "https://www.honda.co.jp/heritage-works/parts/nsx/parts-catalog/download/nsx_parts-catalog_11SW00J3.pdf",
@@ -23,7 +23,7 @@
       "url": "https://www.honda.co.jp/heritage-works/restoration/",
       "hash": "54842b285de84235bec0fa5028ce38eaae76ff436ed1152c5f777a309365c4f6",
       "changedAt": "2026-11-24",
-      "lastOk": "2026-12-06T06:11+09:00",
+      "lastOk": "2026-12-07T06:12+09:00",
       "documents": [],
       "ok": true
     },
@@ -33,7 +33,7 @@
       "url": "https://www.honda.co.jp/sportscar/care/nsx_refresh01/",
       "hash": "451d81fb19ecf74575a342d1da60e72176202f991a51f274b834b2a760c283a1",
       "changedAt": "2026-11-24",
-      "lastOk": "2026-12-06T06:11+09:00",
+      "lastOk": "2026-12-07T06:12+09:00",
       "documents": [],
       "ok": true
     }
@@ -9741,7 +9741,7 @@
     "https://www.honda.co.jp/heritage-works/parts/nsx/parts-catalog/download/nsx_parts-catalog_11SL01J3.pdf": {
       "bytes": 24992959,
       "pages": 750,
-      "textChars": 1583076,
+      "textChars": 1582317,
       "found": 4463,
       "decoded": "",
       "sample": "版 NSXNSXNSXNSX NA1-100 ·110 ·120 ·130 ·140 ·150 ·160 NA2-100 ·110 ·120 管理 No.11SL01J3 発行 平成 14 年 2 月 13131313 © Honda Motor Co., Ltd. 2002 1 2 3 4 5 6 7 8 まえがき 目 次 艤 装 エンジン ミッション 電 装 吸排気系 ヒーター ステアリング ブレーキ サスペンション 車 体 オプション 部品番号索引 部品名索引 このパーツカタログはリサイクルペーパーを使用しております。 NSX NA1-100 1 目 次目 次目 次目 次 2002.02.10 J ページページページページ 1 1 2 3 4 5 6 7 8 パーツカタログのご使用にあたってパーツカタログのご使用にあたってパーツカタログのご使用にあたってパーツカタログのご使用にあたって ●●●●このパーツカタログには下記のモデルを記載しています。このパーツカタログには下記のモデルを記載しています。このパーツカタログには下記のモデルを記載しています。このパーツカタログには下記のモデルを記載しています。 ●●●●このパーツカタログは2002年２月10日現在で編集してあります。このパーツカタログは2002年２月10日現在で編集してあります。このパーツカタログは2002年２月10日現"
@@ -9749,7 +9749,7 @@
     "https://www.honda.co.jp/heritage-works/parts/nsx/parts-catalog/download/nsx_parts-catalog_11SW00J3.pdf": {
       "bytes": 15625245,
       "pages": 420,
-      "textChars": 764930,
+      "textChars": 764193,
       "found": 3387,
       "decoded": "",
       "sample": "版 NSXNSXNSXNSX NA1-170 ·190 NA2-130 ·140 ·150 管理 No.11SW00J3 発行 平成 15 年10 月 3333 © Honda Motor Co., Ltd. 2003 1 2 3 4 5 6 7 8 まえがき 目 次 艤 装 エンジン ミッション 電 装 吸排気系 ヒーター ステアリング ブレーキ サスペンション 車 体 オプション 部品番号索引 部品名索引 このパーツカタログはリサイクルペーパーを使用しております。 NSX-S NA2-130 NSX NA2-130 NSX-R NA2-140 NSX-T NA2-130 1 目 次目 次目 次目 次 2003.10.20 J ページページページページ 1 1 2 3 4 5 6 7 8 パーツカタログのご使用にあたってパーツカタログのご使用にあたってパーツカタログのご使用にあたってパーツカタログのご使用にあたって ●●●●このパーツカタログには下記のモデルを記載しています。このパーツカタログには下記のモデルを記載しています。このパーツカタログには下記のモデルを記載しています。このパーツカタログには下記のモデルを記載しています。 ●●●●このパーツカタログは2003年10月20日現在で編集してあります。このパーツカタログは2003年10月20日現在で編集してあります。このパーツカ"
