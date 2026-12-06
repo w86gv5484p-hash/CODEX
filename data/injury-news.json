@@ -1,7 +1,16 @@
 {
-  "checkedAt": "2026-12-06T10:40:15+00:00",
+  "checkedAt": "2026-12-06T22:30:17+00:00",
   "windowDays": 14,
   "items": [
+    {
+      "playerId": "ritsu-doan",
+      "playerName": "堂安 律",
+      "title": "堂安律が負傷離脱中のフランクフルト、ホームでブレーメンに逆転勝利の写真",
+      "publisher": "ゲキサカ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91T2g1Z24zbm54NTFsQUJCUUlrZjh2bTNjMHZaQzg3U09yeDhXSktVSFdHejgwTlRydkNyZXNiSTB3TDFIcjJYRVlablY4dTYxN1ZHQTZveUdUUHJUNXc?oc=5",
+      "publishedAt": "2026-12-06T17:31:11+00:00",
+      "date": "2026-12-07"
+    },
     {
       "playerId": "ritsu-doan",
       "playerName": "堂安 律",
@@ -9,15 +18,6 @@
       "publisher": "日刊スポーツ",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOWdYRTFxRHYzSlhKUndKZF9vQnRrMEozdEZZd1BUUE1Bc24zM2RESlJSU19SNW81ZTlsOWFvTzBZSlRGU3NTR0F0MC13SENGREtJUGhEMmI3dk1qel83VHJVYWhEMzVjR3p2cnhKdXFGYndERjQ4NlBaMlJZc0QwQ0ROZUxVaThudDRqeGNvZnFBZXhN?oc=5",
       "publishedAt": "2026-12-06T01:34:47+00:00",
-      "date": "2026-12-06"
-    },
-    {
-      "playerId": "ritsu-doan",
-      "playerName": "堂安 律",
-      "title": "堂安律が負傷離脱中のフランクフルト、ホームでブレーメンに逆転勝利 (ゲキサカ)",
-      "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3lkYjh2Zjl6WXV0V3hSRGpKMkNXQWN1bkVuOTYwbEtDZVZsYXhzRXRuSnkycnFJTjhfaktlNHZESEE4WXdSN1JOYnJUOUlidEh3TEdhMk9WUlYwNU5tbW1UYkJWOXBvRFY5bFp3dkdDam0wTG1jU0dta0I2Z01OYjgzVFNjU2lmZGJMbkp3?oc=5",
-      "publishedAt": "2026-12-06T00:51:01+00:00",
       "date": "2026-12-06"
     },
     {
@@ -42,7 +42,7 @@
       "playerId": "takehiro-tomiyasu",
       "playerName": "冨安 健洋",
       "title": "冨安健洋の復帰時期は？「出場できるか不透明な状況が続いている」",
-      "publisher": "千葉テレビ放送",
+      "publisher": "千葉テレビ放送株式会社",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12Y2lOZnNibmVrZ2ZBTGdqUkV6UVc5SzM5cVNkSWMyOTdZNTRDem1yNWN3bTFpRXZNTDdPSnlKUHVoZUZoVEdOeUVLcXRaMEFFMm13aTNrUy1VQTNkVjhF?oc=5",
       "publishedAt": "2026-12-04T10:39:00+00:00",
       "date": "2026-12-04"
@@ -142,7 +142,7 @@
       "playerName": "塩貝 健人",
       "title": "ウォルフスブルク塩貝健人は左太腿裏の重度の負傷で当面は欠場へ 年内4試合は欠場の見通し",
       "publisher": "スポニチ Sponichi Annex",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY0dtVkd0RTJTNFlVNVFXQXpsRGltd1ptTjZoQXhmcHAyWjFhbEF6dGppcEl5RFRWaW95dUw5MmpMWnF1eHVQZWxVSXBQVGVRRndtdDlFMFpfOFJqaW5LUzUzTEFkVjhXTGZqRzh1ZTc1OGhvOFN1cmxFM2ZoY3lQb0htNjJiSHQ5dlA5dg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdDYxcVpyRDkxMGpYS1pZNTNpVTRrWVdadDhMZmVDSFo4S1BJcjVjbW43WmprZUU3UFdSUTY1WC1Wc1pWZ0o5djJhQ1oydVhnYXoxeDUtZVV6bVVaamVVWkZFaDdkYjZtb1FCSlZhS2NXbUhkZzR6RGtjN19WWkYzbzVCRHZFa3FaZndhSQ?oc=5",
       "publishedAt": "2026-11-24T08:00:00+00:00",
       "date": "2026-11-24"
     },
@@ -230,6 +230,7 @@
     "7391b7f92e200f5ba623b0de892ab03869a2ddce6a857f4fba3c91053046c6a9": "2026-11-24T02:29:00+00:00",
     "748114a21fc3bf32c029112681ce69ed3e175a192c7d18e3336418d92ea7fb63": "2026-11-23T22:35:00+00:00",
     "74e533026f9088b5a2519ff6113823a3a2df66908c41efaa781920d0b5893158": "2026-12-01T02:52:16+00:00",
+    "770b3e4502b1b62b1b6dd30f1cea8ce2cd0f9011298187fb3333ffb9386cfa9e": "2026-12-06T17:31:11+00:00",
     "7850f47eab74ba69c9acccd664a9f5798a5aa6cdc148935f5deacef345dca909": "2026-11-23T03:08:41+00:00",
     "790bf792ad24d6d2861d2e02ac1ac0ca6dcf33f8ff6086b6f7ef2e05ba479db9": "2026-11-26T20:00:00+00:00",
     "7b698c39d867a595367714b50570c01c13d9c5820201c96f269a4ae1f01c29c0": "2026-11-24T08:00:00+00:00",
