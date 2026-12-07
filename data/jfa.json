@@ -1,33 +1,20 @@
 {
-  "checkedAt": "2026-12-07T04:55:48Z",
+  "checkedAt": "2026-12-07T22:46:29Z",
   "feeds": {
     "schedule": {
       "status": "ok",
-      "checkedAt": "2026-12-07T04:55:48Z"
+      "checkedAt": "2026-12-07T22:46:29Z"
     },
     "callups": {
       "status": "ok",
-      "checkedAt": "2026-12-07T04:55:48Z"
+      "checkedAt": "2026-12-07T22:46:29Z"
     },
     "results": {
       "status": "ok",
-      "checkedAt": "2026-12-07T04:55:48Z"
+      "checkedAt": "2026-12-07T22:46:29Z"
     }
   },
   "fixtures": [
-    {
-      "id": "result-2025-06-05-australia",
-      "date": "2025-06-05",
-      "opponent": "オーストラリア",
-      "competition": "FIFAワールドカップ予選",
-      "venue": "Perth / Australia",
-      "status": "completed",
-      "score": "0–1",
-      "source": {
-        "label": "International football results（公開データ）",
-        "url": "https://github.com/martj42/international_results/blob/master/results.csv"
-      }
-    },
     {
       "id": "result-2025-06-10-indonesia",
       "date": "2025-06-10",
