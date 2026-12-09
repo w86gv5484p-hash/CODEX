@@ -1,7 +1,16 @@
 {
-  "checkedAt": "2026-12-08T10:42:55+00:00",
+  "checkedAt": "2026-12-09T05:11:22+00:00",
   "windowDays": 14,
   "items": [
+    {
+      "playerId": "kuryu-matsuki",
+      "playerName": "松木 玖生",
+      "title": "SouthamptonのEckert監督、Burnley戦へ「勝利を目指す」 松木玖生は復帰見込み",
+      "publisher": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1udXZTMldRdDRibUQ3cS0xc2lTY0RuWjV1S0JHQW8weTBHVjBmNkhFZzV2b0RzS1RUcm50YlAtX2pYZUh6OEVHb1A3V1dnSVk?oc=5",
+      "publishedAt": "2026-12-08T09:34:00+00:00",
+      "date": "2026-12-08"
+    },
     {
       "playerId": "ritsu-doan",
       "playerName": "堂安 律",
@@ -160,7 +169,7 @@
     "47f50b4ae0b3f2f8c240b4665e483cdd350b677a799f08e104af246a0432a9a4": "2026-11-24T06:08:40+00:00",
     "49163df671c0cef3f5e0bd257fac9c12252a2cd58f9018ebd29ef6461582a2f0": "2026-11-22T08:00:00+00:00",
     "50b9d5d365fa676c13f0ebbc465f8690093d703a992f9538ab660ffb29f0fe09": "2026-11-22T04:43:02+00:00",
-    "50cf5f444d8c1d8d5dff2ba077e5c6ebc0a9a253a7daa880e96b143d752f1216": "2026-12-06T01:34:44+00:00",
+    "50cf5f444d8c1d8d5dff2ba077e5c6ebc0a9a253a7daa880e96b143d752f1216": "2026-12-06T01:34:00+00:00",
     "5141bebf023431edebffa90c542b901d8cd1a5e390be7e6bd6837665e1245c12": "2026-11-22T22:30:00+00:00",
     "529932b9ca29b416423331ac53ed9f2ef3bf7ba7bebc958f42c4d753cc4bfc6b": "2026-11-30T22:00:00+00:00",
     "54ac239e70f3b4fa86768b549e2d9dfbadbe39fe78c3cc3d6ad35d555c2c88e4": "2026-11-21T08:00:00+00:00",
@@ -219,6 +228,7 @@
     "e158050289da4de175e3fed4d4febc6fb114b8d9f38157f12bd6ca15752a494e": "2026-11-30T08:11:49+00:00",
     "e487d6315b4fae50203a30b5e174459fd5fe6a9e114c1bb31ad66daff43c4ebf": "2026-11-27T08:00:00+00:00",
     "e51a2f5ae306e7dd5caaebc0a6195d664a960ff4faf5091e0c139a979a31b663": "2026-11-22T08:00:00+00:00",
+    "e80804f4dd6df0ac5790eaa74bbf56c5afd440e418034699d8f5765d6c754624": "2026-12-08T09:34:00+00:00",
     "e9141bac357e87dfa5ec6e076fea90bbf8caade299870f824f50f8b4e505849f": "2026-11-22T08:00:00+00:00",
     "ea016c4b6a56a0799ea539041be42dfcba708942d26bc2742f7c7ef05571ff0e": "2026-12-03T13:40:45+00:00",
     "ec929816e4747ca7e493f6216abc8a9380ca52d49320aeb274bf74fc5c86f07a": "2026-11-22T00:05:20+00:00",
