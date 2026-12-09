@@ -1,7 +1,16 @@
 {
-  "checkedAt": "2026-12-09T11:28:11+00:00",
+  "checkedAt": "2026-12-09T22:50:59+00:00",
   "windowDays": 14,
   "items": [
+    {
+      "playerId": "kuryu-matsuki",
+      "playerName": "松木 玖生",
+      "title": "SouthamptonのEckert監督、Burnley戦へ「勝利を目指す」 松木玖生は復帰見込み",
+      "publisher": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1udXZTMldRdDRibUQ3cS0xc2lTY0RuWjV1S0JHQW8weTBHVjBmNkhFZzV2b0RzS1RUcm50YlAtX2pYZUh6OEVHb1A3V1dnSVk?oc=5",
+      "publishedAt": "2026-12-08T09:34:00+00:00",
+      "date": "2026-12-08"
+    },
     {
       "playerId": "ritsu-doan",
       "playerName": "堂安 律",
@@ -68,20 +77,11 @@
     {
       "playerId": "takefusa-kubo",
       "playerName": "久保 建英",
-      "title": "【ラ・リーガ】「非常に心配だ」久保建英の先発復帰に現地紙辛辣…交代出場の19歳がゴール (スポーティングニュース日本版)",
+      "title": "【ラ・リーガ】「非常に心配だ」久保建英の先発復帰に現地紙辛辣…交代出場の19歳がゴール（スポーティングニュース日本版）",
       "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQmJCZXlVSVZoOW9jSW9Ha01EOUNsNlRrbHNPVUowUUtUNklNMjY4OWZNdm9QUkY0UEQzQWh3TlpTbjhoMlVUanU2VW9Qc080RmMyWkIwMWc0ZllxcUJnbnVTWms1QUl6WjZYVHZCcUJxMEFKV1JxNi1QTkI0RHhqckxDcERqeGNzR042cFZ3?oc=5",
-      "publishedAt": "2026-11-30T08:11:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaRTNjb3JxVi1vLVEyVnNKN0dtOEkwbV8yOFdVYk1EcThvYlVMYXM2WmRha1dHdEs5MW9QLTBMNnMzc1IzUnFtcWpwUm5CNE1scUhzQ3lsUGc0WHBodmxsbUVreWFWVGtGRzhIR0JiOXE5c2tCMHRvSmxoN1N1Z2M?oc=5",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
       "date": "2026-11-30"
-    },
-    {
-      "playerId": "takefusa-kubo",
-      "playerName": "久保 建英",
-      "title": "【動画】「非常に心配だ」久保建英の先発復帰に現地紙辛辣…交代出場の19歳がゴール",
-      "publisher": "Sporting News JP",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakZBNGxlVS1vYlhCVU5LdV90dXRNYS1MYUZhSVlJTEFOTkJaYlJZd3lwdFdrUWdtVU40ZkJYb1lwSzExRFUteGFOWjB6aXQ0bkJzU1RPcExCeWtWVDAwdEFiMU1ya2FhbVN1TzQ5ZVB6VnZxQzBxUnpkcjJTRkQ1WVdhM01qS1FfQTM2LWFTRDFIMFRGSnNMV2tuY1pZUEdPUnBZYjBBQno?oc=5",
-      "publishedAt": "2026-11-29T08:00:00+00:00",
-      "date": "2026-11-29"
     },
     {
       "playerId": "ayase-ueda",
@@ -171,6 +171,7 @@
     "9a2180a3e9708b3f7c8c9be6fd3106711c99e39e682f97cf31d3f1c266b367fc": "2026-12-01T22:19:21+00:00",
     "9beb200633de05d08c419652cefdda0c4594f8e9d82cfa9f5156e17c0cc850b7": "2026-12-06T00:50:00+00:00",
     "9c8446f7d41b4e55df2bdf5ac872f62576220503f98432aab891235ffebc9f5c": "2026-12-04T10:39:00+00:00",
+    "9d171b880751004ad07e100be8b0343c2415d00b77fde2549095baac87d9f3aa": "2026-11-26T03:25:00+00:00",
     "9fb784df0055c869f69a6ce08fbd0650a81382ff48f51defdc27a954c4ee3625": "2026-12-01T02:38:39+00:00",
     "a5b7ac3694ffa6db080f5dbc80bb1497d54872f5bd12fe2e40726a22655b17bc": "2026-11-21T21:01:42+00:00",
     "a818b3834292ff39576b6e677c7640076267d5f26521d5ac8d67b3f7b550c22c": "2026-11-21T21:40:47+00:00",
@@ -198,7 +199,7 @@
     "ddf490943ce558da21ecc520986ce3cc3c84d781eb8af4a4178037c8e8af5773": "2026-11-23T03:32:12+00:00",
     "deeb0b023c23a326619e32ab79a801266141c0c6ae09c7d0237189a66961fd76": "2026-11-23T08:00:00+00:00",
     "e12d9664a4d8a0aa9fb713f62f40e3be24d0567430fe13d248c0102ac38752ea": "2026-12-01T03:05:51+00:00",
-    "e158050289da4de175e3fed4d4febc6fb114b8d9f38157f12bd6ca15752a494e": "2026-11-30T08:11:49+00:00",
+    "e158050289da4de175e3fed4d4febc6fb114b8d9f38157f12bd6ca15752a494e": "2026-11-30T08:00:00+00:00",
     "e487d6315b4fae50203a30b5e174459fd5fe6a9e114c1bb31ad66daff43c4ebf": "2026-11-27T08:00:00+00:00",
     "e51a2f5ae306e7dd5caaebc0a6195d664a960ff4faf5091e0c139a979a31b663": "2026-11-22T08:00:00+00:00",
     "e80804f4dd6df0ac5790eaa74bbf56c5afd440e418034699d8f5765d6c754624": "2026-12-08T09:34:00+00:00",
