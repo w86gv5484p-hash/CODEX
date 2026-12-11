@@ -1,7 +1,25 @@
 {
-  "checkedAt": "2026-12-11T11:18:20+00:00",
+  "checkedAt": "2026-12-11T22:47:56+00:00",
   "windowDays": 14,
   "items": [
+    {
+      "playerId": "takehiro-tomiyasu",
+      "playerName": "冨安 健洋",
+      "title": "【EL】クリスタルパレス冨安健洋 81日ぶり公式戦復帰 攻守に安定",
+      "publisher": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWhvazExX2k3RjBKYU15amROek5QNE9KOUU0WUg3QTVzdVNGcmNpUlkySWNJOE9zcmVITE1mcDJzV0dLWHFGamtBNE9lYWJDSFQ3d1N0NE42TUVrU0dSNXoyYXkyOGtNSGNvZVNWMzJ0NGFCc1dmTWdicXNQMHZiQlJid2xLTGFfTnBIakRB0gGTAUFVX3lxTE9ieklKYW0zOWxOZGVaaGduQnNpMXY1cnVtQnpwYVpVTm9zYWk2Rk0zN3g5emZYbTYwTFNBX1YzVnJQSGJxNm1ZcWdhUHJubm1jTkxhRW9LNk1wNGpUbHlEdEFSam9OR2RQa1QxSDY5TlNQODczaWNqWkhaaHpQYkRDampkSHBBb0pmbDVwMVdBdS10QQ?oc=5",
+      "publishedAt": "2026-12-11T20:33:41+00:00",
+      "date": "2026-12-12"
+    },
+    {
+      "playerId": "ritsu-doan",
+      "playerName": "堂安 律",
+      "title": "堂安律、けがから復帰へ フランクフルトのヒュッター監督「メンバーに戻れそうだ」と見通し…13日に最下位ボルシアMGとのアウェー戦 (スポーティングニュース日本版)",
+      "publisher": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNREtKQTgwNTBxTURSVEF6cWREWFZhWnhuRUZNRnBHMlZnWkVrYkFwMHVtUUFrODNCaURDY2JSYnBfZWE5Y3hnMkV4THNJTzlIWkhPWHB3YXRWSy0ySHhmN3YwNEtxSGM4ak4zSDJNOFY3elNoLTdsYkRtdnlCNHN3ZlZWSWJvY2FnQnpmb0l3?oc=5",
+      "publishedAt": "2026-12-11T13:34:34+00:00",
+      "date": "2026-12-11"
+    },
     {
       "playerId": "takehiro-tomiyasu",
       "playerName": "冨安 健洋",
@@ -21,22 +39,22 @@
       "date": "2026-12-11"
     },
     {
-      "playerId": "takehiro-tomiyasu",
-      "playerName": "冨安 健洋",
-      "title": "日本人が揃い踏み！ 冨安健洋はケガから約2カ月半ぶりに復帰…クリスタル・パレス、敵地でヤギエロニアとドロー決着",
-      "publisher": "サッカーキング",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zMEVGRm5sZHpzQUVDN3dlUFNmMGoxSWF6QVNyXzlTZkwyWm5DOGVmNjBHa1NrWFVjN2t2d19CYU9aYVJKTnVXS2JSOUpkcDNNUHQwYlRWbElfWjBrNzNxSENQQ2x2cnR6ZV9HWGkyWnZka0poTlZHMXJISEIwQQ?oc=5",
-      "publishedAt": "2026-12-10T23:31:12+00:00",
-      "date": "2026-12-11"
-    },
-    {
       "playerId": "takefusa-kubo",
       "playerName": "久保 建英",
       "title": "【スタメン発表】久保建英が先発復帰。レアル・ソシエダ、ELトレンセ戦。オヤルサバル、ゲデス、ザハリャンらも起用",
-      "publisher": "千葉テレビ放送株式会社",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92QmMzZ0ZzVXYtS21Gc2o3cWNiUk1HSXZOWHNfdk9LQWxJaXBka29COEI2NlFuMmlYQTFPTVRQWTFwQmlLYXZvUDZwLVlHTUtIZ1hlaE1MUHVURG9aMXZuai1BcmQ?oc=5",
+      "publisher": "サカノワ",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5mY3dKaTRwWEo2X3NydWxPUWQ3ZGNpNDN0eWZreHNRemJwYmYxVUs2U0hNTmVLZzZ4Ny1Pemt6dlRwcURCNVpVMg?oc=5",
       "publishedAt": "2026-12-10T19:55:09+00:00",
       "date": "2026-12-11"
+    },
+    {
+      "playerId": "yukinari-sugawara",
+      "playerName": "菅原 由勢",
+      "title": "日本メディア：菅原由勢が5試合連続欠場、カリアリ指揮官は「技術的な選択」と説明",
+      "publisher": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OdnBveXlrTDNJZ0RHdGlENi1BVjlDek0xYmtIWnMxVDB3X3NYLTlYcmZfV29TdFY5UTQ4enA2R0hURlFoR1hzc2llWkVCTm9zMU03UEhNUQ?oc=5",
+      "publishedAt": "2026-12-10T01:11:00+00:00",
+      "date": "2026-12-10"
     },
     {
       "playerId": "kuryu-matsuki",
@@ -66,20 +84,11 @@
       "date": "2026-12-06"
     },
     {
-      "playerId": "ritsu-doan",
-      "playerName": "堂安 律",
-      "title": "【画像】堂安律が足首負傷でポカールを欠場 フランクフルトは大勝も復帰は不透明と現地報道",
-      "publisher": "ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5maDhDSWV4ZHNNaDBvU3NpZnhwWmd1M2llbnlyV3dib0dSN2NST1E2b3RSN2tuMUVEQnFhSWJSbGlFUlhwX3lJSC1icnhjdjg4TWpCZHhXTzdjc0t5VGU3MmJvTUdvUWlYUmM1T3FxcXNLYXdaY1k4Z01Ec1A?oc=5",
-      "publishedAt": "2026-12-03T13:40:45+00:00",
-      "date": "2026-12-03"
-    },
-    {
       "playerId": "ayase-ueda",
       "playerName": "上田 綺世",
       "title": "「叫んじゃいました！」上田綺世、復帰後初ゴールにファン驚がく 「復帰から早すぎ！」「これからもワクワクさせてよ」と祝福の声",
-      "publisher": "47NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlOC1NbkktNUM1ODFLYzYzX1FFY19aRWFZRGpFSmRsRW1xdHBCaTUtMzZOUWJaWDJIUy1hajMwZ0pfU3FLTXhJUUk2VQ?oc=5",
+      "publisher": "SPORTS DATA and ARTICLE",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9PaHJ5SnVMMUxxdzF6U0xrOFJIWVlPMUtnZFJJSFlhNC1KZW5wcWlrR3hHWFV2QldWOWVEZGV0czRldDg?oc=5",
       "publishedAt": "2026-11-30T22:00:00+00:00",
       "date": "2026-12-01"
     },
@@ -117,6 +126,7 @@
     "1038c55f2015dd5b318fb1f6c8d37985dbf2a01dd8862decc6220e2b624ed6aa": "2026-11-21T23:34:42+00:00",
     "11de1dd345f2a5ba0eae920609aacae4fdd9ee7300d89314fe4f17468726cc83": "2026-11-22T02:01:01+00:00",
     "138b842ec633bdc88bd4731b7fc2eab67e28678d0d9da533f2aa97083f67987e": "2026-11-24T01:07:00+00:00",
+    "14c02fb4999a8ffd49de071832395d94ab78ee661bcae5695af3e6e29d016fee": "2026-12-11T13:33:20+00:00",
     "17fecc01b601cfce3b8cd37adccb0695b5f262e3b386f3d052ca41280ec7935a": "2026-11-24T08:00:00+00:00",
     "18fdcb24a5a018481d5fb8ab306ad0c68be6839033272d97ffcdf51be4628aac": "2026-11-23T02:39:00+00:00",
     "1b5a638185140ff10ce8b93b0411d0a9a69abac482a366da7abfc1cff369e64e": "2026-11-22T17:28:48+00:00",
@@ -136,6 +146,7 @@
     "3cbc8b8da3c34340fdd9dd970c6c737705096d8cf7b419cf286a1ea359a9f08f": "2026-12-03T01:08:00+00:00",
     "3e4942cc2e3666558cacd500b8d8c48d0a4a16f607a379b49b5abf7e24dbf9c9": "2026-12-10T19:46:52+00:00",
     "3ef32970322a0d72b2d629addeda415d175bb2313366c80117a38fda069d11d6": "2026-11-22T08:00:00+00:00",
+    "3f20154141a833d1fc003f1f9586d935626594c8c96070428125d4b151b3f09b": "2026-12-11T20:33:41+00:00",
     "3fa7646d64d4f1ef6463f70c137e231f2ed0fe71223ebb3e9f98ae19b8502b25": "2026-12-02T14:00:32+00:00",
     "407b35ffdb751f7da4ed3bd848a646bf2c5ffec56c0949dd9c98d25a313d6a5f": "2026-11-22T08:00:00+00:00",
     "4091042d53c4ffacf027a10d993a44d35d89ed3081310a74706c29914885a285": "2026-11-22T04:48:00+00:00",
@@ -165,6 +176,7 @@
     "770b3e4502b1b62b1b6dd30f1cea8ce2cd0f9011298187fb3333ffb9386cfa9e": "2026-12-06T17:31:11+00:00",
     "7850f47eab74ba69c9acccd664a9f5798a5aa6cdc148935f5deacef345dca909": "2026-11-23T03:08:41+00:00",
     "790bf792ad24d6d2861d2e02ac1ac0ca6dcf33f8ff6086b6f7ef2e05ba479db9": "2026-11-26T20:00:00+00:00",
+    "7b27a09768c9541eafef580b3e9e65a5889572b320f6f41b63fa322aa44cf63f": "2026-12-10T01:11:00+00:00",
     "7b5910ff483a5a60792783f9f5d811c88776c4b31de67252468314f980f26304": "2026-12-03T01:08:56+00:00",
     "7b698c39d867a595367714b50570c01c13d9c5820201c96f269a4ae1f01c29c0": "2026-11-24T08:00:00+00:00",
     "854db1cdb60ea47714581e11ae37d43e0fc79d3a924baee8911bcef02c2dd8b9": "2026-11-22T08:00:00+00:00",
@@ -181,6 +193,7 @@
     "9c8446f7d41b4e55df2bdf5ac872f62576220503f98432aab891235ffebc9f5c": "2026-12-04T10:39:00+00:00",
     "9d171b880751004ad07e100be8b0343c2415d00b77fde2549095baac87d9f3aa": "2026-11-26T03:25:00+00:00",
     "9fb784df0055c869f69a6ce08fbd0650a81382ff48f51defdc27a954c4ee3625": "2026-12-01T02:38:39+00:00",
+    "a1fab3c76ed8aed4a3f7dd1989c94aab85fd5aac827fc4d49a3ff958eada9c5f": "2026-12-11T20:29:00+00:00",
     "a3c1a017fe5c387b501ae9c5ade250c8b441ce997a5aae4de205c2841e12363e": "2026-12-10T17:45:00+00:00",
     "a4f58eb6aff42ccf0bb74ab424895673ac8cf9eeeba3cb2f7df9e9ce648b5049": "2026-12-03T08:00:00+00:00",
     "a5b7ac3694ffa6db080f5dbc80bb1497d54872f5bd12fe2e40726a22655b17bc": "2026-11-21T21:01:42+00:00",
@@ -217,6 +230,7 @@
     "e3906771036f61891dbc91e746c8a0bfb46286205c0208d59f916e1f57828b3d": "2026-12-11T02:42:00+00:00",
     "e487d6315b4fae50203a30b5e174459fd5fe6a9e114c1bb31ad66daff43c4ebf": "2026-11-27T08:00:00+00:00",
     "e51a2f5ae306e7dd5caaebc0a6195d664a960ff4faf5091e0c139a979a31b663": "2026-11-22T08:00:00+00:00",
+    "e76522503b54ba01dfe719a61b429b44a5df1294b466b7b2ca8a9a8951dc51dd": "2026-12-11T13:34:34+00:00",
     "e80804f4dd6df0ac5790eaa74bbf56c5afd440e418034699d8f5765d6c754624": "2026-12-08T09:34:00+00:00",
     "e9141bac357e87dfa5ec6e076fea90bbf8caade299870f824f50f8b4e505849f": "2026-11-22T08:00:00+00:00",
     "ea016c4b6a56a0799ea539041be42dfcba708942d26bc2742f7c7ef05571ff0e": "2026-12-03T13:40:45+00:00",
