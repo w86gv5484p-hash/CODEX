@@ -1,33 +1,20 @@
 {
-  "checkedAt": "2026-12-12T05:04:23Z",
+  "checkedAt": "2026-12-12T22:44:24Z",
   "feeds": {
     "schedule": {
       "status": "ok",
-      "checkedAt": "2026-12-12T05:04:23Z"
+      "checkedAt": "2026-12-12T22:44:24Z"
     },
     "callups": {
       "status": "ok",
-      "checkedAt": "2026-12-12T05:04:23Z"
+      "checkedAt": "2026-12-12T22:44:24Z"
     },
     "results": {
       "status": "ok",
-      "checkedAt": "2026-12-12T05:04:23Z"
+      "checkedAt": "2026-12-12T22:44:24Z"
     }
   },
   "fixtures": [
-    {
-      "id": "result-2025-06-10-indonesia",
-      "date": "2025-06-10",
-      "opponent": "インドネシア",
-      "competition": "FIFAワールドカップ予選",
-      "venue": "Suita / Japan",
-      "status": "completed",
-      "score": "6–0",
-      "source": {
-        "label": "International football results（公開データ）",
-        "url": "https://github.com/martj42/international_results/blob/master/results.csv"
-      }
-    },
     {
       "id": "result-2025-09-06-mexico",
       "date": "2025-09-06",
