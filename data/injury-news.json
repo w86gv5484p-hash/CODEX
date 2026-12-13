@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T05:49:42+00:00",
+  "checkedAt": "2026-12-13T11:00:04+00:00",
   "windowDays": 14,
   "items": [
     {
@@ -86,6 +86,15 @@
     {
       "playerId": "ayase-ueda",
       "playerName": "上田 綺世",
+      "title": "「上田綺世だけが唯一まともな選手だ」連敗のリール、今夏の補強に疑問の声（GOAL）",
+      "publisher": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jeE1uaHFJbEdnZUQyajFjTVFyY3JmbmlBOGQzekFZZnRvOHVfUEhmMWppRVJQUG5mUmVxNFVOd0ljU253WjZTUjdWM1B3SlRGSG1jUi03ZXI1Vy1KcnFyUzVxekRzc0xlVjNYU2FUS3JETXFrV0pPRHU0V2hwYTg?oc=5",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "date": "2026-12-03"
+    },
+    {
+      "playerId": "ayase-ueda",
+      "playerName": "上田 綺世",
       "title": "「叫んじゃいました！」上田綺世、復帰後初ゴールにファン驚がく 「復帰から早すぎ！」「これからもワクワクさせてよ」と祝福の声",
       "publisher": "47NEWS",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlOC1NbkktNUM1ODFLYzYzX1FFY19aRWFZRGpFSmRsRW1xdHBCaTUtMzZOUWJaWDJIUy1hajMwZ0pfU3FLTXhJUUk2VQ?oc=5",
@@ -95,9 +104,9 @@
     {
       "playerId": "takefusa-kubo",
       "playerName": "久保 建英",
-      "title": "【ラ・リーガ】「非常に心配だ」久保建英の先発復帰に現地紙辛辣…交代出場の19歳がゴール (スポーティングニュース日本版)",
+      "title": "【ラ・リーガ】「非常に心配だ」久保建英の先発復帰に現地紙辛辣…交代出場の19歳がゴール（スポーティングニュース日本版）",
       "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQmJCZXlVSVZoOW9jSW9Ha01EOUNsNlRrbHNPVUowUUtUNklNMjY4OWZNdm9QUkY0UEQzQWh3TlpTbjhoMlVUanU2VW9Qc080RmMyWkIwMWc0ZllxcUJnbnVTWms1QUl6WjZYVHZCcUJxMEFKV1JxNi1QTkI0RHhqckxDcERqeGNzR042cFZ3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaRTNjb3JxVi1vLVEyVnNKN0dtOEkwbV8yOFdVYk1EcThvYlVMYXM2WmRha1dHdEs5MW9QLTBMNnMzc1IzUnFtcWpwUm5CNE1scUhzQ3lsUGc0WHBodmxsbUVreWFWVGtGRzhIR0JiOXE5c2tCMHRvSmxoN1N1Z2M?oc=5",
       "publishedAt": "2026-11-30T08:00:00+00:00",
       "date": "2026-11-30"
     },
@@ -154,6 +163,7 @@
     "44adb10dc5cb793047598d716d18cc60be5c1c91b6d64c923732d36f18f01737": "2026-11-25T23:07:59+00:00",
     "45d3aa749875f7e13f14b0b8149a8f4cca6a7e01de0c5740c514e0a18665b141": "2026-11-22T08:00:00+00:00",
     "47f50b4ae0b3f2f8c240b4665e483cdd350b677a799f08e104af246a0432a9a4": "2026-11-24T06:08:40+00:00",
+    "480812ca10430ad2133c12a6cdfefb4ac28e8888e6ad0493e992c77105d9420c": "2026-12-13T00:58:01+00:00",
     "49163df671c0cef3f5e0bd257fac9c12252a2cd58f9018ebd29ef6461582a2f0": "2026-11-22T08:00:00+00:00",
     "50b9d5d365fa676c13f0ebbc465f8690093d703a992f9538ab660ffb29f0fe09": "2026-11-22T04:43:02+00:00",
     "50cf5f444d8c1d8d5dff2ba077e5c6ebc0a9a253a7daa880e96b143d752f1216": "2026-12-06T01:34:00+00:00",
@@ -213,6 +223,7 @@
     "c13f2647950717404e482c62c3df4be7505afd8b0d41d4583c096708b5bf7ea0": "2026-12-10T17:45:00+00:00",
     "c369afca5ede066327675722968a5db2a58a317f78bab10714cd915204e437b7": "2026-12-01T07:18:23+00:00",
     "c4a3b03657e3f86c2c8f2e348bb17faae478da40ac79bce3e6060b142501f7b5": "2026-11-23T22:35:45+00:00",
+    "c6117aab3745a8d3be6653f7ee9104782ac17615b5f76538bd9167acfa54b988": "2026-12-03T08:00:00+00:00",
     "c8b6a7de35cd86ee55569d3a8b10889d2ae1ffa3ace194c891833d6d591045ca": "2026-11-21T22:35:43+00:00",
     "caed4175b3e1fe9bb922a3c46b7c2f2eec74cac5108b2bb9a386e57c0a68adb3": "2026-12-01T07:18:23+00:00",
     "cbe358e4054e549003f25dcccafaf095e3929697d24705b3864666a7862c4a0d": "2026-11-22T08:00:00+00:00",
