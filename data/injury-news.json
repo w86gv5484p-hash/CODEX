@@ -1,7 +1,16 @@
 {
-  "checkedAt": "2026-12-13T11:00:04+00:00",
+  "checkedAt": "2026-12-13T22:48:13+00:00",
   "windowDays": 14,
   "items": [
+    {
+      "playerId": "ao-tanaka",
+      "playerName": "田中 碧",
+      "title": "田中碧、大けがでW杯を欠場した三笘薫への思いを吐露「１％の可能性は捨ててほしくなかった」",
+      "publisher": "日刊スポーツ",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTFBzNVRWYi1WZ0VBdFJWMm1HNGI1UExDdzlhUUdoejRVRmZTeVJydEtZbzVvSFRhVUVyMkllc2MyRUc2WkpqVzNrclVHRUdDQzJmeGh5eTB3RjVRckFhUW5sZW9mOEU3YnFDa2x2dDU1UjcyeDFzbWZ4TnJKWEQwSkx0aFN5UU00TXJ4NA?oc=5",
+      "publishedAt": "2026-12-13T21:21:41+00:00",
+      "date": "2026-12-14"
+    },
     {
       "playerId": "ritsu-doan",
       "playerName": "堂安 律",
@@ -14,9 +23,9 @@
     {
       "playerId": "takehiro-tomiyasu",
       "playerName": "冨安 健洋",
-      "title": "【EL】クリスタルパレス冨安健洋 81日ぶり公式戦復帰 攻守に安定",
-      "publisher": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWhvazExX2k3RjBKYU15amROek5QNE9KOUU0WUg3QTVzdVNGcmNpUlkySWNJOE9zcmVITE1mcDJzV0dLWHFGamtBNE9lYWJDSFQ3d1N0NE42TUVrU0dSNXoyYXkyOGtNSGNvZVNWMzJ0NGFCc1dmTWdicXNQMHZiQlJid2xLTGFfTnBIakRB0gGTAUFVX3lxTE9ieklKYW0zOWxOZGVaaGduQnNpMXY1cnVtQnpwYVpVTm9zYWk2Rk0zN3g5emZYbTYwTFNBX1YzVnJQSGJxNm1ZcWdhUHJubm1jTkxhRW9LNk1wNGpUbHlEdEFSam9OR2RQa1QxSDY5TlNQODczaWNqWkhaaHpQYkRDampkSHBBb0pmbDVwMVdBdS10QQ?oc=5",
+      "title": "【EL】クリスタルパレス冨安健洋 81日ぶり公式戦復帰 攻守に安定（スポニチアネックス）",
+      "publisher": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wWnRPM1VuWW5NYTh1UmtKY2Q5VE13eTl6cy0zQU01d2ZkZFNRRWtqMFFjWVJYckNYVWRSWUJzQ0lBRHNaRWV2ZS1CNXJxaDBsQmZiWkpLMmhROXZ5Tm1kQTNMbGxTTjAwb3ZrXzRUMEFRYjlZMkZGYUJxem50MFk?oc=5",
       "publishedAt": "2026-12-11T20:29:00+00:00",
       "date": "2026-12-12"
     },
@@ -66,15 +75,6 @@
       "date": "2026-12-10"
     },
     {
-      "playerId": "kuryu-matsuki",
-      "playerName": "松木 玖生",
-      "title": "SouthamptonのEckert監督、Burnley戦へ「勝利を目指す」 松木玖生は復帰見込み",
-      "publisher": "懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1udXZTMldRdDRibUQ3cS0xc2lTY0RuWjV1S0JHQW8weTBHVjBmNkhFZzV2b0RzS1RUcm50YlAtX2pYZUh6OEVHb1A3V1dnSVk?oc=5",
-      "publishedAt": "2026-12-08T09:34:00+00:00",
-      "date": "2026-12-08"
-    },
-    {
       "playerId": "ritsu-doan",
       "playerName": "堂安 律",
       "title": "堂安律が負傷離脱中のフランクフルト、ホームでブレーメンに逆転勝利の写真",
@@ -122,6 +122,7 @@
   ],
   "earliestFeedDates": {
     "015e4f0acec950c605e586f6d539f47922b6b063d1dcd9192e58261b62629828": "2026-11-27T08:00:00+00:00",
+    "02fe8cc044319fb43754fb1563fc2f0d3decb7d44556e200a7e50971fbaa6c72": "2026-12-13T21:21:41+00:00",
     "0437b29a901bc97e2c520d7ed732edbc3a9bae1dff9834e34eb20eb525cb6355": "2026-11-23T22:15:00+00:00",
     "05fe441efd34dab8fdba99261e7ce21ac3a9a6f26e9997d7748299b5df013f04": "2026-11-21T08:00:00+00:00",
     "0a443ce62f38a376c9a2992d698f2389df2284e6cc460621bd1771c207ce90d6": "2026-11-22T02:42:33+00:00",
@@ -145,6 +146,7 @@
     "242194be4e64a9233dccfce2db39f216fd8cdd6d74e3cce9547a9f45394be19b": "2026-11-21T08:00:00+00:00",
     "267b36cf6569593d8ef5454347bff7d1825bcdd5183cb111b73db146975c699e": "2026-11-23T05:45:26+00:00",
     "277e6e187fbc618369ee0bd9615a05bdba599fe306ce9db4d6218f87f477ea86": "2026-12-10T17:45:00+00:00",
+    "28c7d105fd653f6549c7acd6a6783d922f00ea2b3978ae6ed12a0eb4d0125114": "2026-12-13T21:04:16+00:00",
     "2a89fa53667058d97ae65dc5bca1916b1aaaa54476025d504cfb11938c71baad": "2026-11-22T08:00:00+00:00",
     "2b13cbaa7c393e863379bdbadf3bfdb420801e8dd29acc3325c022ec9c86480b": "2026-11-21T16:53:51+00:00",
     "2b863513b26b2b91e422802962a4ab50a0f53e212849ca6ee9c628d9bac5d904": "2026-11-26T11:50:00+00:00",
@@ -177,6 +179,7 @@
     "5c113731fbd4bb7c8db8c8695efc6ad00b902bede8b3c01f596b7b9fd8bb654f": "2026-12-03T01:09:01+00:00",
     "5c98e38a911f3c7479bf1e06c0129d38c74705595532c0fe69d1f2f66bf0ded7": "2026-11-20T08:00:00+00:00",
     "61f6afb22d35cdc891292eb1b88c5c768fd59fb94a30186a948343a5bd0b242d": "2026-12-04T12:50:00+00:00",
+    "6749a6f48f341fd7f5050c824b2a06904dd564b7bb8b684a9114dfa37a86b49b": "2026-12-11T20:29:00+00:00",
     "6a0003063756ce03d27e8fe6f1f8559a8f958d297366d12ed549f22607636c2b": "2026-11-29T08:00:00+00:00",
     "6d12e590d8b43b0064f08df7bb24a24f1eca368c7c2db209a7258bccdc2c0012": "2026-11-29T23:56:00+00:00",
     "6f5e35d53110b4741b8a0f8200eb3f1b8525dc01a9fc24cc0b81480a8687658b": "2026-11-22T08:00:00+00:00",
