@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-18T04:29:34Z",
+  "checkedAt": "2026-12-18T10:26:38Z",
   "feeds": {
     "schedule": {
       "status": "ok",
-      "checkedAt": "2026-12-18T04:29:34Z"
+      "checkedAt": "2026-12-18T10:26:38Z"
     },
     "callups": {
-      "status": "ok",
+      "status": "unavailable",
       "checkedAt": "2026-12-18T04:29:34Z"
     },
     "results": {
       "status": "ok",
-      "checkedAt": "2026-12-18T04:29:34Z"
+      "checkedAt": "2026-12-18T10:26:38Z"
     }
   },
   "fixtures": [
@@ -321,6 +321,52 @@
         "url": "https://www.jfa.jp/samuraiblue/schedule_result/2027.html"
       },
       "venue": "東京/国立競技場"
+    },
+    {
+      "id": "jfa-match-2027-06-11-対戦相手未定",
+      "date": "2027-06-11",
+      "opponent": "対戦相手未定",
+      "competition": "キリンチャレンジカップ2027",
+      "status": "scheduled",
+      "source": {
+        "label": "JFA 試合日程・結果",
+        "url": "https://www.jfa.jp/samuraiblue/schedule_result/2027.html"
+      },
+      "venue": "大阪/パナソニック スタジアム 吹田"
+    },
+    {
+      "id": "jfa-match-2027-06-15-対戦相手未定",
+      "date": "2027-06-15",
+      "opponent": "対戦相手未定",
+      "competition": "キリンチャレンジカップ2027",
+      "status": "scheduled",
+      "source": {
+        "label": "JFA 試合日程・結果",
+        "url": "https://www.jfa.jp/samuraiblue/schedule_result/2027.html"
+      },
+      "venue": "北海道/札幌ドーム"
+    },
+    {
+      "id": "jfa-match-2027-09-23-対戦相手未定",
+      "date": "2027-09-23",
+      "opponent": "対戦相手未定",
+      "competition": "キリンチャレンジカップ2027",
+      "status": "scheduled",
+      "source": {
+        "label": "JFA 試合日程・結果",
+        "url": "https://www.jfa.jp/samuraiblue/schedule_result/2027.html"
+      }
+    },
+    {
+      "id": "jfa-match-2027-09-26-対戦相手未定",
+      "date": "2027-09-26",
+      "opponent": "対戦相手未定",
+      "competition": "キリンチャレンジカップ2027",
+      "status": "scheduled",
+      "source": {
+        "label": "JFA 試合日程・結果",
+        "url": "https://www.jfa.jp/samuraiblue/schedule_result/2027.html"
+      }
     },
     {
       "id": "jfa-match-2027-12-23-インドネシア、タイ、カタール",
