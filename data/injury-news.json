@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T04:23:36+00:00",
+  "checkedAt": "2026-12-19T10:15:46+00:00",
   "windowDays": 14,
   "items": [
     {
@@ -93,6 +93,15 @@
       "date": "2026-12-12"
     },
     {
+      "playerId": "takehiro-tomiyasu",
+      "playerName": "冨安 健洋",
+      "title": "【画像】【EL】クリスタルパレス冨安健洋 81日ぶり公式戦復帰 攻守に安定",
+      "publisher": "ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xQ3YwbU1weXhPWkhTTGM3OEl0eEQycFJOcldLc1BuZW9uVHcxZzJxV1lSQV9jajI3N3otaTZmWm9vSTgxYWZfbTY3YVJrQVFqQm9rR2ZzMDNZTlRWWWxoV3BFWnRXek84SGhEVF9NTFBlZ0t6R3VqVmR6c2I?oc=5",
+      "publishedAt": "2026-12-11T20:29:00+00:00",
+      "date": "2026-12-12"
+    },
+    {
       "playerId": "ritsu-doan",
       "playerName": "堂安 律",
       "title": "堂安律、けがから復帰へ フランクフルトのヒュッター監督「メンバーに戻れそうだ」と見通し…13日に最下位ボルシアMGとのアウェー戦 (スポーティングニュース日本版)",
@@ -108,15 +117,6 @@
       "publisher": "Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wQVlieUljdXM5VllyM2wzTXFNbEIxNktibm5IVmY5bmxJSEpVM0xQYUZzOUE4eWRZamdXeFo5Nm9UOHEyVU1CVm11LW5EX3FXcUc1OWthOVZJNWpMNUx2cFZycENaeFJPWGNHZWpoNkk5WXNEaXBpRlZ3TEMzbGc?oc=5",
       "publishedAt": "2026-12-11T02:43:01+00:00",
-      "date": "2026-12-11"
-    },
-    {
-      "playerId": "takehiro-tomiyasu",
-      "playerName": "冨安 健洋",
-      "title": "3か月近く離脱した冨安健洋が先発復帰…クリスタル・パレスは小林友希所属のヤギェウォニアと2-2",
-      "publisher": "ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWtwbS1INEJ2bGZqMVFoY3VhbUR2MVpNbEJFb3J4aVlqMFFlOFZkVXZXcDFBclFRMzh5S1Fsdm5uQWhlR1lsZS02ckoyYnVqUTA2YmxEckdDd1ZibEFqMmJqNF9ZbmhXNFY3aFg4d1k0S1otNmM4a0VzbzdCRkpYd2h30gGHAUFVX3lxTE56MFRZRTg5Zjhna0tpNjRMRTYtUHhvU09QQ2d1OFd0emtjRUZwNF9wWUhJdnlwa1B3bThoNUctSmVLUnZ6VlNlOEdPMGdtRDNlTGNrMkI4VVVONmgya2FDUVZCQTdRbmxwbkxtd1E4YTlDSUh5YlBFUW9aT2RaeHU1SDM1cklrWQ?oc=5",
-      "publishedAt": "2026-12-11T01:28:00+00:00",
       "date": "2026-12-11"
     },
     {
@@ -143,6 +143,7 @@
     "0c9cc9b2707806990ab7b991a96f0765eab67f14bcc9d7e2ebfe2d880c697593": "2026-11-24T08:00:00+00:00",
     "0cc4b769c1cb3105aa26ff9b7e4eb87e240f221f3f2f6e3891be608b11366b23": "2026-12-15T04:20:27+00:00",
     "0eada8384d35798f63b7eb5a15a8991ab41b359a86e7372b50ebcbb467de831c": "2026-11-29T22:49:00+00:00",
+    "0eb5468ad4c0038ea5378df6c6eaa1e332f991633610b10f4053e0d54a883b92": "2026-12-11T20:29:00+00:00",
     "0eb67d879589e92a2741914fd7be7554aa8edbe1c7663cd744220deb7949b0d3": "2026-11-23T05:41:00+00:00",
     "1038c55f2015dd5b318fb1f6c8d37985dbf2a01dd8862decc6220e2b624ed6aa": "2026-11-21T23:34:42+00:00",
     "11de1dd345f2a5ba0eae920609aacae4fdd9ee7300d89314fe4f17468726cc83": "2026-11-22T02:01:01+00:00",
