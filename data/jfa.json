@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-23T01:48:37Z",
+  "checkedAt": "2026-12-24T01:58:37Z",
   "feeds": {
     "schedule": {
       "status": "ok",
-      "checkedAt": "2026-12-23T01:48:37Z"
+      "checkedAt": "2026-12-24T01:58:37Z"
     },
     "callups": {
       "status": "unavailable",
@@ -11,7 +11,7 @@
     },
     "results": {
       "status": "ok",
-      "checkedAt": "2026-12-23T01:48:37Z"
+      "checkedAt": "2026-12-24T01:58:37Z"
     }
   },
   "fixtures": [
