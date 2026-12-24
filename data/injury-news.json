@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-24T01:58:41+00:00",
+  "checkedAt": "2026-12-24T10:58:02+00:00",
   "windowDays": 14,
   "items": [
     {
       "playerId": "daizen-maeda",
       "playerName": "前田 大然",
       "title": "前田大然にセルティック復帰報道！本人も注目発言「終わった」その理由とは…",
-      "publisher": "au Webポータル",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVZ1Z4X3puMHkwLTg2SWt4YnRSQzlKTlJJS3ozNVNaYi1tWTNtSmtlRXJzYWlWZFJtNFpCZTc5LVRpSGtHV241ZnY2Qms1VHpSczBzWkRrWTN1NlJiQVNhWUMxcE1YbEVuQXpCOXJn?oc=5",
+      "publisher": "Football Tribe",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JeVdDZ0VIMWtKRW9zR3NKZ292aC00R0Nad0FqTHFVMlRUM0tVcUR2TVpwSHhqR2taLWYxZXZ6ZGFXNU94X0NMczFYdWVva0VrN3pBelRVOUxKQ1plNVFmOA?oc=5",
       "publishedAt": "2026-12-21T22:24:00+00:00",
       "date": "2026-12-22"
     },
@@ -46,6 +46,15 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcllXV29Cb2N0YTNmeGh0YVFiQnVidXZXZ1JsQkVLTDFmSTlWRTFKbld2cVdRM3NhV2RqYVY0bmZPeHlTUHJhcE5qWW03MU9wMVc5SEZrLXdzcGNaMnBqdnVhN1pSQjcwem0yRS15Smx0YUxNSkV0WEdjRXVVU0M5cUJzdDlueU1Valcxa3pn?oc=5",
       "publishedAt": "2026-12-19T17:16:05+00:00",
       "date": "2026-12-20"
+    },
+    {
+      "playerId": "ayase-ueda",
+      "playerName": "上田 綺世",
+      "title": "上田綺世、復帰し途中出場 サッカーのフランス１部 | 全国のニュース",
+      "publisher": "福井新聞社",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zQ3V5S2dFOWVnLUhKc0kzX1BEZjVjZURUYWFWV3dpZ1N3MktLXzRISFNLeEw0WDU0ZFZjeGJqVVZyYUY3US1XNDlTSGpRdjVPQXBJV2Uydmp1clFsZmlhb2NJenlMMDlFc2NRQQ?oc=5",
+      "publishedAt": "2026-12-19T09:40:10+00:00",
+      "date": "2026-12-19"
     },
     {
       "playerId": "kaishu-sano",
@@ -125,7 +134,7 @@
       "title": "堂安律、けがから復帰へ フランクフルトのヒュッター監督「メンバーに戻れそうだ」と見通し…13日に最下位ボルシアMGとのアウェー戦 (スポーティングニュース日本版)",
       "publisher": "Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNREtKQTgwNTBxTURSVEF6cWREWFZhWnhuRUZNRnBHMlZnWkVrYkFwMHVtUUFrODNCaURDY2JSYnBfZWE5Y3hnMkV4THNJTzlIWkhPWHB3YXRWSy0ySHhmN3YwNEtxSGM4ak4zSDJNOFY3elNoLTdsYkRtdnlCNHN3ZlZWSWJvY2FnQnpmb0l3?oc=5",
-      "publishedAt": "2026-12-11T13:34:34+00:00",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
       "date": "2026-12-11"
     },
     {
@@ -189,6 +198,7 @@
     "2e84910606da58db4b6c5d4991ef46f93d6a793a2fb0d0eeba980c39e2ae8a6a": "2026-12-04T08:00:00+00:00",
     "302f45ebf096b2392ae6dec0ecee115b5999de4e3655dfdb0bc02e671d14e214": "2026-11-27T08:00:00+00:00",
     "3096ded25b3394fd3224252eb052084d6f44228f1c152870185626318042199b": "2026-11-26T08:00:00+00:00",
+    "33c436755e69f6e451f268139252f85bd497d29f7ba1f4bb72f96b7722af606e": "2026-12-19T09:40:10+00:00",
     "356759c821fb705a5dd9d3e67db9fa6db6fc51040417471a486a8fff0c304b1b": "2026-12-21T22:24:00+00:00",
     "384860788a8a731af04dfc78eb1d7298e7756464ada535ec2c9c21312081ee08": "2026-11-22T08:00:00+00:00",
     "3950d880e3f4e825eeba22ff4ac6b79af17f06d88b81367d8d369de12b97fd00": "2026-12-01T11:35:00+00:00",
@@ -308,7 +318,7 @@
     "e487d6315b4fae50203a30b5e174459fd5fe6a9e114c1bb31ad66daff43c4ebf": "2026-11-27T08:00:00+00:00",
     "e51a2f5ae306e7dd5caaebc0a6195d664a960ff4faf5091e0c139a979a31b663": "2026-11-22T08:00:00+00:00",
     "e72bb56987bc86c7cc1cf7393b41dc660e76e9c5402a063aabff5113c3c08431": "2026-12-19T16:25:48+00:00",
-    "e76522503b54ba01dfe719a61b429b44a5df1294b466b7b2ca8a9a8951dc51dd": "2026-12-11T13:34:34+00:00",
+    "e76522503b54ba01dfe719a61b429b44a5df1294b466b7b2ca8a9a8951dc51dd": "2026-12-11T08:00:00+00:00",
     "e80804f4dd6df0ac5790eaa74bbf56c5afd440e418034699d8f5765d6c754624": "2026-12-08T09:34:00+00:00",
     "e9073a8808836fd522044b9a51c096fcfba2df281002e46c773aefee153796ef": "2026-12-21T20:26:45+00:00",
     "e9141bac357e87dfa5ec6e076fea90bbf8caade299870f824f50f8b4e505849f": "2026-11-22T08:00:00+00:00",
