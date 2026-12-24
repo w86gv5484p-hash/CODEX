@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#e9eef2">
+  <title>意匠しらべ（試作）</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="top"><div class="wrap">
+    <p class="brand">意匠しらべ<span>試作・衣類</span></p>
+    <nav aria-label="メニュー"><a href="#check" data-tab="check">調べる</a><a href="#guide" data-tab="guide">出願の手順</a></nav>
+  </div></header>
+  <main class="wrap">
+    <p class="notice"><b>候補はすべて架空のサンプルです。</b>実際の登録意匠は検索していないので、権利の確認には使えません。</p>
+    <div id="check">
+      <section aria-labelledby="h1"><h1 id="h1">作ったデザインの特徴を整理して、似た候補と見比べる</h1>
+        <div class="input-grid">
+          <div class="photo">
+            <label class="drop" for="file"><span id="preview"><b>画像を選ぶ</b><small>服全体・正面・無地の背景</small></span></label>
+            <input type="file" id="file" accept="image/png,image/jpeg,image/webp">
+            <button type="button" class="quiet" id="clear-image" hidden>画像を外す</button>
+            <p id="image-note" class="hint" role="status"></p>
+          </div>
+          <div>
+            <label for="text">デザインの説明</label>
+            <textarea id="text" rows="6" maxlength="2000" placeholder="例：オーバーサイズのパーカー。長袖で、腹部にカンガルーポケット。無地。"></textarea>
+            <div class="row"><button type="button" class="primary" id="extract">特徴を整理する</button><button type="button" class="quiet" id="example">例文を入れる</button></div>
+            <p class="hint">画像と文章は端末の中だけで処理します。送信も保存もせず、ページを閉じると消えます。</p>
+          </div>
+        </div>
+      </section>
+      <section id="features" hidden aria-labelledby="h-features"><h2 id="h-features" tabindex="-1">特徴を確認する</h2>
+        <p>文章から読み取った内容です。違うところや「未確認」を直してください。画像からは輪郭だけを使います。</p>
+        <p id="parse-note" class="warn" hidden></p>
+        <div id="feature-form" class="feature-form"></div>
+        <button type="button" class="primary" id="search">候補を見る</button>
+      </section>
+      <section id="results" hidden aria-labelledby="h-results"><h2 id="h-results" tabindex="-1">見比べる候補</h2>
+        <p id="result-note"></p>
+        <div class="compare"><div id="list" class="list" role="group" aria-label="候補"></div><div id="detail" class="detail" aria-live="polite"></div></div>
+        <button type="button" class="primary" id="to-report">相談資料を作る</button>
+      </section>
+      <section id="report" hidden aria-labelledby="h-report"><h2 id="h-report" tabindex="-1">弁理士への相談資料</h2>
+        <div class="report-form">
+          <label>デザインの名前<input id="r-name" maxlength="80" placeholder="例：2027春 パーカー"></label>
+          <label>公開の状況<select id="r-public"><option value="unknown">未確認</option><option value="no">まだ公開していない</option><option value="yes">公開・販売した</option></select></label>
+          <label id="r-date-wrap" hidden>最初に公開した日<input type="date" id="r-date"></label>
+        </div>
+        <p id="deadline" class="warn" role="status" hidden></p>
+        <pre id="report-text" tabindex="0" aria-label="相談資料の内容"></pre>
+        <div class="row"><button type="button" class="primary" id="copy">文章をコピー</button><button type="button" class="quiet" id="download">テキストで保存</button><span id="copy-note" role="status"></span></div>
+        <p class="hint">画像は含まれません。公開前のデザインを渡すときは、相手に守秘義務があるかを先に確認してください。</p>
+      </section>
+    </div>
+    <div id="guide" hidden>
+      <h1>意匠登録出願までの手順</h1>
+      <p>一般的な流れです。出願する人が自分で進めるか、弁理士に依頼します。このアプリは願書の作成や出願の代行をしません。</p>
+      <ol class="steps">
+        <li><h2>公開を止めて、公開歴を確かめる</h2><p>SNS、展示会、販売で先に公開すると、原則として新しさを失います。例外の適用を受けるには、公開日から1年以内の出願と所定の手続が必要です。第三者が先に出願・公開していると、例外でも救われないことがあります。</p><a href="https://www.jpo.go.jp/system/design/shutugan/tetuzuki/ishou-reigai-tetsuduki/index.html" target="_blank" rel="noopener noreferrer">特許庁：新規性喪失の例外</a></li>
+        <li><h2>先行する意匠を調べる</h2><p>J-PlatPatで登録意匠を調べます。出願中のものや秘密意匠など、公報だけでは内容が分からないものもあります。</p><a href="https://www.j-platpat.inpit.go.jp/" target="_blank" rel="noopener noreferrer">J-PlatPat</a></li>
+        <li><h2>判断を弁理士に相談する</h2><p>登録できそうか、他人の意匠権に触れないかは、弁理士か弁護士に相談します。未登録の商品でも、形の模倣は不正競争防止法の問題になることがあります。柄やロゴは著作権・商標権も関係します。</p><a href="https://www.benrishi-navi.com/" target="_blank" rel="noopener noreferrer">日本弁理士会：弁理士ナビ</a></li>
+        <li><h2>願書と図面を用意する</h2><p>意匠登録願に、物品の名称と、意匠を表す図面・写真などをそろえます。服とスカートのように物品が違えば、原則として別々に出願します。</p><a href="https://www.jpo.go.jp/system/basic/design/" target="_blank" rel="noopener noreferrer">特許庁：初めての意匠出願</a></li>
+        <li><h2>出願し、審査を受ける</h2><p>書面かオンラインで出願します。出願料は1意匠16,000円です。登録できる場合は登録料（1〜3年目は毎年8,500円、4年目以降は毎年16,900円）を納めると権利が発生します。</p><a href="https://www.jpo.go.jp/system/process/tesuryo/hyou.html" target="_blank" rel="noopener noreferrer">特許庁：料金一覧</a></li>
+      </ol>
+      <p class="hint">2026年12月23日に、特許庁サイトの検索結果で確認した内容です。書面で出願すると別に電子化手数料がかかります。料金と様式は、出願の直前に特許庁のページで確認してください。</p>
+    </div>
+  </main>
+  <noscript><p class="wrap">JavaScript を有効にしてください。</p></noscript>
+  <script src="./engine.js"></script><script src="./samples.js"></script><script src="./app.js"></script>
+</body>
+</html>
