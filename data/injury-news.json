@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T01:44:04+00:00",
+  "checkedAt": "2026-12-28T12:32:47+00:00",
   "windowDays": 14,
   "items": [
     {
@@ -73,15 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXZlSXJ3a2hmd1VEdVdxVHBsRTEybVdwYkxjRzdodFBpVWpaSkt5aGR5MThrYVpBeDFlQzJrZUppQVVGSXpJQWtOOEQwV2FtMlZhRXdKMFlZci1zczI2ZEFKdDk5NV9xNWU2S2dmeEpfWi1PWlFLQWVkWFBuMlVwRllCck1wZ19FNmFSZzJR?oc=5",
       "publishedAt": "2026-12-15T04:20:27+00:00",
       "date": "2026-12-15"
-    },
-    {
-      "playerId": "ritsu-doan",
-      "playerName": "堂安 律",
-      "title": "【ブンデスリーガ】堂安律が復帰、宇野禅斗・町野修斗のボルシアMGと2-2 地元メディアは宇野に「守備ラインの前で多くの仕事をこなした」（スポーティングニュース日本版）",
-      "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SQVExdVNfY3hRREFSa2xZRlpQX3VUUXFqYUE0VVU2ZlVDOWliX3I1NDdFaGF6QmE5YU1DVVlIT3o0TDdoTGhSSnItYzF6VUVWVFF0REo3TVdIenV6T2xxVjhQNlItVGduaEtwdTk1LXpVMWhSTXhrYVN5TjRrWFk?oc=5",
-      "publishedAt": "2026-12-14T03:19:49+00:00",
-      "date": "2026-12-14"
     }
   ],
   "earliestFeedDates": {
@@ -132,7 +123,7 @@
     "3950d880e3f4e825eeba22ff4ac6b79af17f06d88b81367d8d369de12b97fd00": "2026-12-01T11:35:00+00:00",
     "3bdbed889859847aace05a4b00708941b6ffe4924c74e1269cc5e42a7351ae06": "2026-11-22T08:00:00+00:00",
     "3cbc8b8da3c34340fdd9dd970c6c737705096d8cf7b419cf286a1ea359a9f08f": "2026-12-03T01:08:00+00:00",
-    "3dbfcf84c48da7c375acb3ced62fe9e5575f1b771bb459d641a4bd06d52de51c": "2026-12-18T13:36:29+00:00",
+    "3dbfcf84c48da7c375acb3ced62fe9e5575f1b771bb459d641a4bd06d52de51c": "2026-12-18T08:00:00+00:00",
     "3e4942cc2e3666558cacd500b8d8c48d0a4a16f607a379b49b5abf7e24dbf9c9": "2026-12-10T19:46:00+00:00",
     "3ef32970322a0d72b2d629addeda415d175bb2313366c80117a38fda069d11d6": "2026-11-22T08:00:00+00:00",
     "3f20154141a833d1fc003f1f9586d935626594c8c96070428125d4b151b3f09b": "2026-12-11T20:29:00+00:00",
@@ -220,7 +211,7 @@
     "c4a3b03657e3f86c2c8f2e348bb17faae478da40ac79bce3e6060b142501f7b5": "2026-11-23T22:35:45+00:00",
     "c5d3d2f8e7b0bc4ca76fffda5c7c129b57cf998f006b78343b202e8e335a9849": "2026-12-19T00:38:41+00:00",
     "c6117aab3745a8d3be6653f7ee9104782ac17615b5f76538bd9167acfa54b988": "2026-12-03T08:00:00+00:00",
-    "c712c4f55d6172201fecda9cab8afa3d43d181660a3345958e60f9f516fe00c1": "2026-12-18T13:53:52+00:00",
+    "c712c4f55d6172201fecda9cab8afa3d43d181660a3345958e60f9f516fe00c1": "2026-12-18T08:00:00+00:00",
     "c8b6a7de35cd86ee55569d3a8b10889d2ae1ffa3ace194c891833d6d591045ca": "2026-11-21T22:35:43+00:00",
     "caed4175b3e1fe9bb922a3c46b7c2f2eec74cac5108b2bb9a386e57c0a68adb3": "2026-12-01T07:18:23+00:00",
     "cb7896e5160a6336ca47ff239ee6c798b38f1d68535c26637ee94d16045e04ed": "2026-12-21T20:20:00+00:00",
