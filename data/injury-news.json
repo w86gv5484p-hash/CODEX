@@ -1,7 +1,16 @@
 {
-  "checkedAt": "2026-12-30T02:17:11+00:00",
+  "checkedAt": "2026-12-30T11:20:43+00:00",
   "windowDays": 14,
   "items": [
+    {
+      "playerId": "koki-machida",
+      "playerName": "町田 浩樹",
+      "title": "「ごめん…」「機内は地獄のようでした」フライト中の妻に届いた絶望のLINE…サッカー日本代表DF町田浩樹からW杯を奪った大ケガの真相―2026下半期読まれた記事",
+      "publisher": "Number Web",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5cGM3QXlEem9oQTV4WHhtZVRFbnFyaTFLYjhvdzZwVDFlN09uaGV5R0JaZGhBOWprVU9Fd2FPTHZTZDZva2ZZeWtXaEp6SXZscldjeTRtTUEtcDdYQm9OcHdn?oc=5",
+      "publishedAt": "2026-12-29T23:12:15+00:00",
+      "date": "2026-12-30"
+    },
     {
       "playerId": "kuryu-matsuki",
       "playerName": "松木 玖生",
@@ -14,10 +23,10 @@
     {
       "playerId": "koki-machida",
       "playerName": "町田 浩樹",
-      "title": "「ごめん…」「機内は地獄のようでした」フライト中の妻に届いた絶望のLINE…サッカー日本代表DF町田浩樹からW杯を奪った大ケガの真相―2026下半期読まれた記事（ミムラユウスケ）",
-      "publisher": "Number Web",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlQ1l3d0t3dExXMTNkenluVnFSaEhPMFc3VDhDSi1zakdLY1RWeFJIWFc4alBHd0xERy1mdjN3ZXlUY3V6ZVJuenJYZTJlckU5bVRGZDhHdlYtSVRENDdv?oc=5",
-      "publishedAt": "2026-12-29T21:01:00+00:00",
+      "title": "町田浩樹、左膝前十字靭帯断裂から約1年5カ月ぶり代表復帰 対ブラジル戦で先発し日本を勝利に導く",
+      "publisher": "懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zbEdaZ0pFelE1by1YR1I3Mjd1dmhuTTliY1c5eEtQMi1rTHNCblBiTXFlR2RFWFpRRjVqT3NFZ1BEU0hIMFNhLW9YWjUyTjQ?oc=5",
+      "publishedAt": "2026-12-29T22:33:00+00:00",
       "date": "2026-12-30"
     },
     {
@@ -90,6 +99,7 @@
     "02fe8cc044319fb43754fb1563fc2f0d3decb7d44556e200a7e50971fbaa6c72": "2026-12-13T21:00:00+00:00",
     "0437b29a901bc97e2c520d7ed732edbc3a9bae1dff9834e34eb20eb525cb6355": "2026-11-23T22:15:00+00:00",
     "05fe441efd34dab8fdba99261e7ce21ac3a9a6f26e9997d7748299b5df013f04": "2026-11-21T08:00:00+00:00",
+    "07feb84f54b3c2ece350e3425bedd2269f48acc6d89b2fda316fe08aa66e0e5c": "2026-12-29T23:12:15+00:00",
     "0a443ce62f38a376c9a2992d698f2389df2284e6cc460621bd1771c207ce90d6": "2026-11-22T02:42:33+00:00",
     "0ad2805123a099497f0a79c00171940e610a8c3ef1020f4c98c5ce15b53a49e6": "2026-11-24T08:00:00+00:00",
     "0b46b4ce96b8780f9697401fd65e05da6ddc1ef568015b62f95937957ecb226f": "2026-11-22T02:42:33+00:00",
@@ -115,6 +125,7 @@
     "2350ca8b7e0a647a150bbf808d3fee225aeb210f12147ded62a087828bf1b333": "2026-12-18T22:36:00+00:00",
     "239ef96efdd7964db943824d877a4cf96003348650150d84c6c5baa58a59d2bf": "2026-11-21T08:00:00+00:00",
     "242194be4e64a9233dccfce2db39f216fd8cdd6d74e3cce9547a9f45394be19b": "2026-11-21T08:00:00+00:00",
+    "26753574cc5fa7cc1b13d6312d3186facc8d2a0682c5181743558df7cf0ee67c": "2026-12-29T22:33:00+00:00",
     "267b36cf6569593d8ef5454347bff7d1825bcdd5183cb111b73db146975c699e": "2026-11-23T05:45:26+00:00",
     "277e6e187fbc618369ee0bd9615a05bdba599fe306ce9db4d6218f87f477ea86": "2026-12-10T17:45:00+00:00",
     "28c7d105fd653f6549c7acd6a6783d922f00ea2b3978ae6ed12a0eb4d0125114": "2026-12-13T21:00:02+00:00",
