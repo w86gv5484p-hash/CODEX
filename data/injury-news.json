@@ -1,13 +1,22 @@
 {
-  "checkedAt": "2026-12-30T11:20:43+00:00",
+  "checkedAt": "2026-12-31T01:59:24+00:00",
   "windowDays": 14,
   "items": [
+    {
+      "playerId": "daizen-maeda",
+      "playerName": "前田 大然",
+      "title": "前田大然が先発復帰も後半に途中交代…最下位イプスウィッチはチェルシーに4失点完敗、12戦未勝利の写真",
+      "publisher": "ゲキサカ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kbjNKQ09oUjFVLXdzZlBNREhRMlAtWG9QQ0ZXUnpZOW5XVTFJTGNhbVpkeHVnUmdEUlkzc01yYUVGNXoyQXRLUjBhWXRCdm1MQkJULU9naUUwUGhPTVE?oc=5",
+      "publishedAt": "2026-12-30T22:43:21+00:00",
+      "date": "2026-12-31"
+    },
     {
       "playerId": "koki-machida",
       "playerName": "町田 浩樹",
       "title": "「ごめん…」「機内は地獄のようでした」フライト中の妻に届いた絶望のLINE…サッカー日本代表DF町田浩樹からW杯を奪った大ケガの真相―2026下半期読まれた記事",
       "publisher": "Number Web",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5cGM3QXlEem9oQTV4WHhtZVRFbnFyaTFLYjhvdzZwVDFlN09uaGV5R0JaZGhBOWprVU9Fd2FPTHZTZDZva2ZZeWtXaEp6SXZscldjeTRtTUEtcDdYQm9OcHdn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwUmlGRkZMWlUwSktsa19RTWxvSVpVdFlhaHlwWllmSUhfUDRYUktxODNZRnFaMnRVcVBybmlXYVU1aUY1emhwQUE3TFEtZC1xTVRKMGh6QmtlLUk?oc=5",
       "publishedAt": "2026-12-29T23:12:15+00:00",
       "date": "2026-12-30"
     },
@@ -17,7 +26,7 @@
       "title": "松木玖生、左サイドで復帰も「ほぼインパクトなし」…サウサンプトンは年内最終戦で11か月ぶりのホーム敗戦",
       "publisher": "ｄメニューニュース",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUGt1ckJYRU1obk90X0lVdTJYYjJJTHV0cW9hRU5RVi1nZEtpVTVzbGZRUlBOZ1hKcmZFT3lJTVdjQUdZZ19QdFh0UDZkM2l5M056TDY1amhZeVFQSGcwS3lncW11Z25OeHB5RjJENjFfSXY3LU5hR2tkS0ZRMzE1SXROVnlqLU5GN2MzZTFmNkJvNlBOdlF4cjZINERQQdIBowFBVV95cUxPUlM3QlR2VG01RkNUUlduRF9VNHlHQlExQnBWM2RPcHBOZjNOVERWQ0ZrS190Skl0OEpwOTVySkUwSjM1UklyLThxY21YOEdIX3dpQlYxM1RZdnUzYjlqYUFialZMOGFOdkZOUWtRUjAzWDVEMm1VQWUtSC14cXRwWVR5N2tTR0NRRWxiUlVTVVNGUjFNUkRhNlVKdHJ4UW12ZXJB?oc=5",
-      "publishedAt": "2026-12-29T23:11:20+00:00",
+      "publishedAt": "2026-12-29T23:09:00+00:00",
       "date": "2026-12-30"
     },
     {
@@ -28,6 +37,15 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zbEdaZ0pFelE1by1YR1I3Mjd1dmhuTTliY1c5eEtQMi1rTHNCblBiTXFlR2RFWFpRRjVqT3NFZ1BEU0hIMFNhLW9YWjUyTjQ?oc=5",
       "publishedAt": "2026-12-29T22:33:00+00:00",
       "date": "2026-12-30"
+    },
+    {
+      "playerId": "takehiro-tomiyasu",
+      "playerName": "冨安 健洋",
+      "title": "冨安健洋、プレミア復帰へ意欲 サッカー日本代表ＤＦ、２７歳",
+      "publisher": "山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lT1RmM0VYX2VxeEpsSDUxdHhTaXA0dGVKbk1vYWpCOFg4aTh3U0dDNWE4NVN6MUh0OFozVTlfMnN1MTMtRk1vWmxpalc1ZzNPVVE?oc=5",
+      "publishedAt": "2026-12-27T09:55:19+00:00",
+      "date": "2026-12-27"
     },
     {
       "playerId": "ayase-ueda",
@@ -129,6 +147,7 @@
     "267b36cf6569593d8ef5454347bff7d1825bcdd5183cb111b73db146975c699e": "2026-11-23T05:45:26+00:00",
     "277e6e187fbc618369ee0bd9615a05bdba599fe306ce9db4d6218f87f477ea86": "2026-12-10T17:45:00+00:00",
     "28c7d105fd653f6549c7acd6a6783d922f00ea2b3978ae6ed12a0eb4d0125114": "2026-12-13T21:00:02+00:00",
+    "294d46ef05bd855387a8680c71f5ae2e4a01ccd517740b8a55ba468530005f0c": "2026-12-30T22:43:21+00:00",
     "2a89fa53667058d97ae65dc5bca1916b1aaaa54476025d504cfb11938c71baad": "2026-11-22T08:00:00+00:00",
     "2b13cbaa7c393e863379bdbadf3bfdb420801e8dd29acc3325c022ec9c86480b": "2026-11-21T16:53:51+00:00",
     "2b863513b26b2b91e422802962a4ab50a0f53e212849ca6ee9c628d9bac5d904": "2026-11-26T11:50:00+00:00",
@@ -171,11 +190,12 @@
     "5c113731fbd4bb7c8db8c8695efc6ad00b902bede8b3c01f596b7b9fd8bb654f": "2026-12-03T01:09:01+00:00",
     "5c98e38a911f3c7479bf1e06c0129d38c74705595532c0fe69d1f2f66bf0ded7": "2026-11-20T08:00:00+00:00",
     "61f6afb22d35cdc891292eb1b88c5c768fd59fb94a30186a948343a5bd0b242d": "2026-12-04T08:00:00+00:00",
+    "650567fa4b86be5854f57f590d21bd4d343a73ace58f4cebb0d139717e798ba4": "2026-12-30T22:07:00+00:00",
     "6749a6f48f341fd7f5050c824b2a06904dd564b7bb8b684a9114dfa37a86b49b": "2026-12-11T20:29:00+00:00",
     "6a0003063756ce03d27e8fe6f1f8559a8f958d297366d12ed549f22607636c2b": "2026-11-29T08:00:00+00:00",
     "6d12e590d8b43b0064f08df7bb24a24f1eca368c7c2db209a7258bccdc2c0012": "2026-11-29T23:56:00+00:00",
     "6f5e35d53110b4741b8a0f8200eb3f1b8525dc01a9fc24cc0b81480a8687658b": "2026-11-22T08:00:00+00:00",
-    "723a58cf99ff3ce67587a1f0f7352924f48a55d8730102f429d0ef5b2281f16a": "2026-12-29T23:11:20+00:00",
+    "723a58cf99ff3ce67587a1f0f7352924f48a55d8730102f429d0ef5b2281f16a": "2026-12-29T23:09:00+00:00",
     "72a2cf25eadc66ddd8cdbe1816320f3dfb9d9d67bc334728a78e4aa7b6c6dc8e": "2026-12-19T17:16:05+00:00",
     "7391b7f92e200f5ba623b0de892ab03869a2ddce6a857f4fba3c91053046c6a9": "2026-11-24T02:29:00+00:00",
     "748114a21fc3bf32c029112681ce69ed3e175a192c7d18e3336418d92ea7fb63": "2026-11-23T22:35:00+00:00",
@@ -240,6 +260,7 @@
     "cbe358e4054e549003f25dcccafaf095e3929697d24705b3864666a7862c4a0d": "2026-11-22T08:00:00+00:00",
     "cf6cbe3ef99694a6a4a88ec698a22d385e4920829d84341c1f076fa200dec342": "2026-11-20T08:00:00+00:00",
     "d24a3688bff7a17dc1a74bf1f3c6b8e047257e375d556a4689bab1e28bc4536d": "2026-12-18T12:03:50+00:00",
+    "d26d0fba7826ca1ee182ac50bb95c9e312ae843663e84a9ea4b438e010fd8035": "2026-12-27T09:55:19+00:00",
     "d69617bda7e38c165a3da3506057bac7b0f39db725d2a3657cd7556ec311a32c": "2026-12-18T23:17:17+00:00",
     "d6be2b2db9014ab144b09653807c4071d3a9f17364091e9d98fe77233b5688f3": "2026-12-03T02:46:38+00:00",
     "d7b10f7a2bec72061415eeb18a531adff10e469e8c56df6c5e0b0988f7b5b2a7": "2026-12-13T01:21:34+00:00",
