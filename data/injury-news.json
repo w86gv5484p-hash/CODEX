@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T02:15:54+00:00",
+  "checkedAt": "2027-01-02T10:54:08+00:00",
   "windowDays": 14,
   "items": [
     {
@@ -68,10 +68,10 @@
     {
       "playerId": "kaishu-sano",
       "playerName": "佐野 海舟",
-      "title": "佐野海舟、加入後初の欠場 公式戦100試合連続出場ならず マインツはケルンと２－２ドロー (日刊スポーツ)",
-      "publisher": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1pUU0V6NnpzYnZkTVVyNTNaaVlid1hrTERvQWNnSTM3a3Z4V1ZrRGE3Mi10VnM3Q0txMzBfMHkwNUNpU2pFZ0ltOVN0aEQyT0lINndZd0ROM08weWU0ZHhRRGtzT0llci1CQWljQ2pTMktNNm85WmY3UGVPSzJZelBVcUNYN2w5OVppbVhR?oc=5",
-      "publishedAt": "2026-12-19T21:15:12+00:00",
+      "title": "佐野海舟、加入後初の欠場 公式戦100試合連続出場ならず マインツはケルンと２−２ドロー",
+      "publisher": "ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObTZWZ3A1aEw1OERUaWllVldEOTY4OGFSQ2dBTjdzY1ktdUVyTUFxLVdxaFZZaFBWTTU0dHFZd0otRk41N1QzUV9IcEpTQkxhS1FoengwWFVHb0hzS2ptcXE5ckE4WTNSSXVBQWt2Z2FxbE9jYkFpNWZ6R2dzdi1SMUM4RmJMUVo5VXFWVTlDZTl2YlFjbmfSAZsBQVVfeXFMUHM2eFl3aFFzMkQxOE51TW1RLXRkRW43b2tvUUpJLTBtNVNCaV9oSmJKbmxfUVoxZG4zU3EwN2F5M3FnUGZWREFWTHlOTGpFNy1nQW1PYmFVbHpmRFpybDdsNDZSLXhmUFNQd1VLQXB2VXlzLWVXU0YtMGNwU0F5V2FSUklNTzdtSUVsUUdTLXFuX2tnTWtJMEVScUU?oc=5",
+      "publishedAt": "2026-12-20T08:00:00+00:00",
       "date": "2026-12-20"
     },
     {
@@ -82,15 +82,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcllXV29Cb2N0YTNmeGh0YVFiQnVidXZXZ1JsQkVLTDFmSTlWRTFKbld2cVdRM3NhV2RqYVY0bmZPeHlTUHJhcE5qWW03MU9wMVc5SEZrLXdzcGNaMnBqdnVhN1pSQjcwem0yRS15Smx0YUxNSkV0WEdjRXVVU0M5cUJzdDlueU1Valcxa3pn?oc=5",
       "publishedAt": "2026-12-19T17:16:05+00:00",
       "date": "2026-12-20"
-    },
-    {
-      "playerId": "ayase-ueda",
-      "playerName": "上田 綺世",
-      "title": "上田綺世、復帰し途中出場 サッカーのフランス１部 | 全国のニュース",
-      "publisher": "福井新聞社",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zQ3V5S2dFOWVnLUhKc0kzX1BEZjVjZURUYWFWV3dpZ1N3MktLXzRISFNLeEw0WDU0ZFZjeGJqVVZyYUY3US1XNDlTSGpRdjVPQXBJV2Uydmp1clFsZmlhb2NJenlMMDlFc2NRQQ?oc=5",
-      "publishedAt": "2026-12-19T09:40:10+00:00",
-      "date": "2026-12-19"
     }
   ],
   "earliestFeedDates": {
@@ -176,6 +167,7 @@
     "650567fa4b86be5854f57f590d21bd4d343a73ace58f4cebb0d139717e798ba4": "2026-12-30T22:07:00+00:00",
     "6749a6f48f341fd7f5050c824b2a06904dd564b7bb8b684a9114dfa37a86b49b": "2026-12-11T20:29:00+00:00",
     "6a0003063756ce03d27e8fe6f1f8559a8f958d297366d12ed549f22607636c2b": "2026-11-29T08:00:00+00:00",
+    "6b3901ef321dc9c12bb3a54666e7f923d100e1628660b35b54ae4447e10776c5": "2026-12-20T08:00:00+00:00",
     "6d12e590d8b43b0064f08df7bb24a24f1eca368c7c2db209a7258bccdc2c0012": "2026-11-29T23:56:00+00:00",
     "6f5e35d53110b4741b8a0f8200eb3f1b8525dc01a9fc24cc0b81480a8687658b": "2026-11-22T08:00:00+00:00",
     "723a58cf99ff3ce67587a1f0f7352924f48a55d8730102f429d0ef5b2281f16a": "2026-12-29T23:09:00+00:00",
